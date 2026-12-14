@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nagrik Saathi</title>
+<meta name="description" content="नागरिक साथी — हर राज्य के लिए सही शिकायत पोर्टल और हेल्पलाइन, हिंदी-अंग्रेज़ी में शिकायत और RTI का मसौदा, जन-प्रतिनिधियों के संपर्क और समय-सीमा ट्रैकर। The right complaint portal for every Indian state, RTI drafts and a deadline tracker.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nagrik Saathi · नागरिक साथी">
+<meta property="og:description" content="नागरिक साथी — हर राज्य के लिए सही शिकायत पोर्टल और हेल्पलाइन, हिंदी-अंग्रेज़ी में शिकायत और RTI का मसौदा, जन-प्रतिनिधियों के संपर्क और समय-सीमा ट्रैकर। The right complaint portal for every Indian state, RTI drafts and a deadline tracker.">
+<meta name="theme-color" content="#f4f4f1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6b5f'/%3E%3Cpath d='M21 16h15l9 9v21a3 3 0 0 1-3 3H21a3 3 0 0 1-3-3V19a3 3 0 0 1 3-3z' fill='none' stroke='white' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M25 34l5 5 9-10' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>try{var th=localStorage.getItem('nagrik.theme');if(th==='light'||th==='dark')document.documentElement.setAttribute('data-theme',th)}catch(e){}</script>
+<style>
+/* VOICE everyday civic tool in Hindi and English: calm, exact, few words
+   COLOUR warm off-white and charcoal, one deep-teal accent, terracotta only for deadlines; a soft slate dark mode
+   TYPE the Apple system font (San Francisco, with Kohinoor Devanagari for Hindi) and the nearest system font elsewhere
+   LAYOUT laptop: two columns per tab under a sticky bar; phone: one column with an iOS-style tab bar */
+:root{color-scheme:light;
+ --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,"Kohinoor Devanagari","Nirmala UI","Noto Sans Devanagari",sans-serif;
+ --bg:#f4f4f1;--bg2:#ecebe6;--field:#fff;--raised:#fff;--track:#e7e6e0;
+ --ink:#1f2326;--mute:#686d72;--line:#e3e1da;--line2:#d2cfc6;
+ --acc:#0f6b5f;--acc-ink:#fff;--acc-soft:#e1efeb;--acc-line:#b7d6ce;
+ --warn:#b3473a;--warn-ink:#fff;--warn-soft:#f7e8e5;--amber:#b07419;--ok:#2e7a4f;
+ --paper:#fff;--shadow:0 1px 2px rgba(24,28,26,.05),0 8px 24px rgba(24,28,26,.05)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+ --bg:#141716;--bg2:#1a1e1d;--field:#1d2120;--raised:#33393a;--track:#262b2a;
+ --ink:#e8ebe9;--mute:#9ba3a0;--line:#2c3230;--line2:#3b4240;
+ --acc:#5bbfae;--acc-ink:#08201b;--acc-soft:#18332f;--acc-line:#2c5a52;
+ --warn:#ec8f80;--warn-ink:#2b0e0a;--warn-soft:#3a2220;--amber:#ddb06a;--ok:#7fcf9e;
+ --paper:#1a1e1d;--shadow:none}}
+:root[data-theme=dark]{color-scheme:dark;
+ --bg:#141716;--bg2:#1a1e1d;--field:#1d2120;--raised:#33393a;--track:#262b2a;
+ --ink:#e8ebe9;--mute:#9ba3a0;--line:#2c3230;--line2:#3b4240;
+ --acc:#5bbfae;--acc-ink:#08201b;--acc-soft:#18332f;--acc-line:#2c5a52;
+ --warn:#ec8f80;--warn-ink:#2b0e0a;--warn-soft:#3a2220;--amber:#ddb06a;--ok:#7fcf9e;
+ --paper:#1a1e1d;--shadow:none}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--font);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{padding:22px max(4vw,16px) 12px}
+.top .in{max-width:1240px;margin:0 auto;display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.top h1{font-size:clamp(28px,4vw,34px);font-weight:700;letter-spacing:-.025em}
+.top p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.tools{display:flex;gap:8px;align-items:center}
+.ibtn{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--field);display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.ibtn:hover{background:var(--bg2)}
+.ibtn svg{width:19px;height:19px}
+.nav{position:sticky;top:0;z-index:4;background:var(--bg);background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:2px;padding:6px max(4vw,16px)}
+.nav a{display:flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:10px;color:var(--mute);text-decoration:none;font-weight:600;font-size:15px;position:relative}
+.nav a:hover{color:var(--ink)}
+.nav a svg{width:20px;height:20px;flex:none}
+.nav a[aria-current=page]{color:var(--acc);background:var(--acc-soft)}
+.nav .sm{display:none}
+.badge{min-width:18px;height:18px;border-radius:9px;background:var(--warn);color:var(--warn-ink);font-size:12px;display:grid;place-items:center;padding:0 5px;font-weight:700}
+@media(max-width:759px){.nav{position:fixed;top:auto;bottom:0;left:0;right:0;border-top:1px solid var(--line);border-bottom:0;padding:3px 2px calc(3px + env(safe-area-inset-bottom,0px));justify-content:space-around;gap:0}.nav a{flex:1 1 0;flex-direction:column;justify-content:center;gap:2px;padding:4px 1px;font-size:11.5px;font-weight:500;min-height:52px;text-align:center;white-space:nowrap}.nav a svg{width:23px;height:23px}.nav a[aria-current=page]{background:none;font-weight:600}.nav .lg{display:none}.nav .sm{display:inline}.nav .badge{position:absolute;top:3px;left:calc(50% + 6px)}body{padding-bottom:80px}}
+</style>
+<header class="top"><div class="in">
+  <div><h1 data-t="appT">नागरिक साथी</h1><p data-t="appS">शिकायत, RTI और समय-सीमा — एक जगह।</p></div>
+  <div class="tools"><div class="seg" id="ulang" aria-label="भाषा / Language"><button type="button" data-v="hi" lang="hi">हिंदी</button><button type="button" data-v="en" lang="en">English</button></div><button class="ibtn" id="themeBtn" type="button"></button></div>
+</div></header>
+<nav class="nav" id="nav">
+  <a href="#complain" data-v="complain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg><span data-t="navC">शिकायत</span></a>
+  <a href="#reps" data-v="reps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.2A5 5 0 0 1 21.5 19"/></svg><span class="lg" data-t="navR">जन-प्रतिनिधि</span><span class="sm" data-t="navRs">प्रतिनिधि</span></a>
+  <a href="#rti" data-v="rti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5"/><path d="M9 12h6M9 15.5h6M9 19h3"/></svg><span>RTI</span></a>
+  <a href="#track" data-v="track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2.5h6"/></svg><span data-t="navT">ट्रैकर</span><b class="badge" id="badge" hidden></b></a>
+  <a href="#help" data-v="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="navH">हेल्पलाइन</span></a>
+</nav>
+
+<style>
+.view{max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 40px}
+.two{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.two{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px;align-items:start}.sticky{position:sticky;top:72px;max-height:calc(100vh - 88px);overflow:auto;scrollbar-width:thin}}
+.col{display:grid;gap:16px;align-content:start}
+.card{border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.4vw,24px);background:var(--field);box-shadow:var(--shadow);display:grid;gap:14px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h2{font-size:21px;font-weight:700}
+h3{font-size:16px;font-weight:600;line-height:1.3}
+.tag{font-size:13px;font-weight:500;color:var(--mute);background:var(--bg2);border-radius:999px;padding:3px 10px}
+.hint{margin:0;font-size:14px;color:var(--mute)}
+.warnt{margin:0;font-size:14px;color:var(--warn)}
+.warnt:empty{display:none}
+.field{display:grid;gap:6px}
+label{font-weight:500;font-size:15px}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line2);border-radius:12px;background:var(--field);font-size:16px;transition:border-color .15s,box-shadow .15s}
+input:not([type=checkbox]):focus,select:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
+::placeholder{color:var(--mute);opacity:.7}
+select{-webkit-appearance:none;appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23878d92' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:12px 8px}
+textarea{resize:vertical;line-height:1.45}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--line2);background:var(--field);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink)}
+.btn:hover{background:var(--bg2)}
+.btn.pri{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.btn.pri:hover{background:var(--acc);filter:brightness(1.07)}
+.btn.ghost{border-color:transparent;background:none;color:var(--mute)}
+.btn.ghost:hover{color:var(--ink);background:var(--bg2)}
+.btn:disabled{opacity:.5;cursor:default}
+.seg{display:inline-flex;flex-wrap:wrap;justify-self:start;max-width:100%;border-radius:11px;padding:2px;gap:2px;background:var(--track)}
+.seg button{min-height:36px;padding:0 14px;border:0;border-radius:9px;background:none;cursor:pointer;font-weight:600;font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--raised);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.14)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line2);background:var(--field);cursor:pointer;font-weight:500;font-size:14px}
+.chips button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);background:var(--acc-soft)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;cursor:pointer}
+.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--acc);flex:none}
+.grid2{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.grid2 .full{grid-column:1/-1}
+.ai{display:grid;gap:8px;padding:14px;border-radius:14px;background:var(--acc-soft);border:1px solid var(--acc-line)}
+.msg{font-size:14px;color:var(--mute)}
+.warns{margin:0;padding-left:18px;font-size:14px;color:var(--warn)}
+.warns:empty{display:none}
+.paper{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,28px)}
+.lt{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:15.5px/1.65 var(--font)}
+details.help{border-top:1px solid var(--line);padding-top:10px}
+details.help summary{cursor:pointer;font-weight:600;color:var(--acc);padding:6px 0}
+.cg{display:grid;gap:8px}
+.cg+.cg{margin-top:14px}
+.cg h3{font-size:13px;font-weight:600;color:var(--mute)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:360px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tiles button{min-height:50px;padding:6px 10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);text-align:start;font-weight:600;font-size:14.5px;cursor:pointer;line-height:1.25;transition:background .15s,border-color .15s}
+.tiles button:hover{border-color:var(--line2)}
+.tiles button[aria-pressed=true]{border-color:var(--acc);background:var(--acc-soft);color:var(--acc)}
+.stones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.stones button{display:grid;justify-items:center;align-content:start;gap:4px;padding:8px 2px 6px;border:1px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer;font-size:13px;line-height:1.2;text-align:center}
+.stones svg{width:36px;height:48px}
+.stones button[aria-pressed=true]{border-color:var(--acc);background:var(--acc-soft);color:var(--acc);font-weight:600}
+.ladder{list-style:none;margin:0;padding:0;counter-reset:s}
+.ladder>li{position:relative;padding:0 0 18px 44px;counter-increment:s}
+.ladder>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--acc-soft);color:var(--acc);display:grid;place-items:center;font-weight:700;font-size:14px}
+.ladder>li:first-child::before{background:var(--acc);color:var(--acc-ink)}
+.ladder>li::after{content:"";position:absolute;left:14px;top:36px;bottom:4px;width:2px;border-radius:1px;background:var(--line)}
+.ladder>li:last-child{padding-bottom:0}
+.ladder>li:last-child::after{display:none}
+.ladder .when{display:block;font-size:13px;font-weight:600;color:var(--mute)}
+.ladder>li:first-child .when{color:var(--acc)}
+.ladder h3{margin:1px 0 2px}
+.ladder p{margin:0 0 8px;font-size:14.5px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 13px;border-radius:999px;border:1px solid var(--line2);text-decoration:none;color:var(--acc);font-weight:600;background:var(--field);cursor:pointer;font-size:14px}
+.chip:hover{background:var(--acc-soft);border-color:var(--acc-line)}
+.chip.act{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.chip .n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.keep{margin:8px 0 0;padding-left:20px;display:grid;gap:4px}
+.count{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.count.over{color:var(--warn);font-weight:600}
+</style>
+
+<main class="view" id="v-complain" aria-labelledby="h-c">
+<div class="two">
+<div class="col">
+  <section class="card">
+    <h2 id="h-c" data-t="cQ">समस्या किस बारे में है?</h2>
+    <div class="field"><label for="cSt" data-t="stateL">राज्य / केंद्रशासित प्रदेश</label><select id="cSt"></select></div>
+    <div id="cats"></div>
+    <div class="field" id="subWrap"><span class="hint" id="subQ"></span><div id="subs"></div><p class="hint" id="subTip"></p></div>
+  </section>
+  <section class="card" aria-labelledby="h-route">
+    <h2 id="h-route" data-t="routeH">कहाँ और कैसे — क्रम से</h2>
+    <ol class="ladder" id="ladder"></ol>
+    <details class="help"><summary data-t="keepH">शिकायत के साथ क्या रखें</summary><ul class="keep hint" id="keep"></ul></details>
+  </section>
+</div>
+<div class="col sticky">
+  <section class="card" aria-labelledby="h-d">
+    <div class="hd"><h2 id="h-d" data-t="draftH">शिकायत का मसौदा</h2><div class="seg" id="cLang"><button type="button" data-v="hi" lang="hi">हिंदी</button><button type="button" data-v="en" lang="en">English</button></div></div>
+    <div class="ai" id="cAi" hidden>
+      <label for="cAiIn" data-t="cAiL">समस्या अपने शब्दों में लिखें — AI नीचे के खाने भर देगा</label>
+      <textarea id="cAiIn" rows="2" data-tp="cAiP"></textarea>
+      <div class="row"><button class="btn pri" id="cAiGo" type="button" data-t="cAiGo">खाने भरें</button><button class="btn" id="cAiStop" type="button" hidden data-t="stop">रोकें</button><span class="msg" id="cAiMsg" aria-live="polite"></span></div>
+    </div>
+    <div class="grid2">
+      <div class="field"><label for="cVill" data-t="cVillL">गाँव / मोहल्ला</label><input id="cVill" data-c="vill" data-tp="cVillP"></div>
+      <div class="field"><label for="cGp" data-t="cGpL">ग्राम पंचायत / वार्ड</label><input id="cGp" data-c="gp" data-tp="cGpP"></div>
+      <div class="field"><label for="cBlock" data-t="cBlockL">ब्लॉक / तहसील</label><input id="cBlock" data-c="block"></div>
+      <div class="field"><label for="cDist" data-t="cDistL">ज़िला</label><input id="cDist" data-c="dist"></div>
+      <div class="field full"><label for="cProb" data-t="cProbL">समस्या (एक पंक्ति में)</label><input id="cProb" data-c="problem" data-tp="cProbP"></div>
+      <div class="field"><label for="cSince" data-t="cSinceL">कब से</label><input id="cSince" data-c="since" data-tp="cSinceP"></div>
+      <div class="field"><label for="cImpact" data-t="cImpactL">किस पर असर</label><input id="cImpact" data-c="impact" data-tp="cImpactP"></div>
+      <div class="field full"><label for="cDemand" data-t="cDemandL">क्या कार्रवाई चाहिए</label><input id="cDemand" data-c="demand" data-tp="cDemandP"></div>
+    </div>
+    <div class="paper"><pre class="lt" id="cOut"></pre></div>
+    <div class="row"><button class="btn pri" id="cCopy" type="button" data-t="cCopy">शिकायत कॉपी करें</button><button class="btn" id="cTrack" type="button" data-t="cToTrack">दर्ज कर दी? ट्रैकर में जोड़ें</button><button class="btn ghost" id="cClear" type="button" data-t="cClear">नया मसौदा</button></div>
+    <div class="field"><span class="hint" data-t="cPostH">सोशल मीडिया के लिए संक्षिप्त पोस्ट</span><pre class="lt" id="cPost" style="font-size:15px"></pre><div class="row"><button class="btn" id="cPostCopy" type="button" data-t="cPostCopy">पोस्ट कॉपी करें</button><span class="count" id="cPostN"></span></div></div>
+  </section>
+</div>
+</div>
+</main>
+
+<style>
+.reps{display:grid;gap:10px}
+.rep{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:8px;background:var(--bg)}
+.rep h3{font-size:15px}
+.rep .g{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.rep .g label{display:grid;gap:4px;font-size:13px;font-weight:500;color:var(--mute)}
+.rep .g input{min-height:40px;padding:8px 10px;color:var(--ink)}
+.rep .links:empty{display:none}
+.steps{margin:0;padding-left:22px;display:grid;gap:12px}
+.steps li::marker{color:var(--acc);font-weight:700}
+</style>
+<main class="view" id="v-reps" hidden aria-labelledby="h-area">
+<div class="two">
+<div class="col">
+  <section class="card">
+    <h2 id="h-area" data-t="areaH">मेरा क्षेत्र</h2>
+    <div class="grid2">
+      <div class="field"><label for="aSt" data-t="stateL">राज्य / केंद्रशासित प्रदेश</label><select id="aSt" data-a="st"></select></div>
+      <div class="field"><label for="aDist" data-t="aDistL">ज़िला</label><input id="aDist" data-a="dist"></div>
+      <div class="field"><label for="aBlock" data-t="aBlockL">ब्लॉक / तहसील</label><input id="aBlock" data-a="block"></div>
+      <div class="field"><label for="aGp" data-t="aGpL">ग्राम पंचायत / वार्ड</label><input id="aGp" data-a="gp"></div>
+      <div class="field full"><label for="aVill" data-t="aVillL">गाँव / मोहल्ला</label><input id="aVill" data-a="vill"></div>
+      <div class="field"><label for="aAc" data-t="aAcL">विधानसभा क्षेत्र</label><input id="aAc" data-a="ac" data-tp="aAcP"></div>
+      <div class="field"><label for="aPc" data-t="aPcL">लोकसभा क्षेत्र</label><input id="aPc" data-a="pc" data-tp="aPcP"></div>
+    </div>
+    <p class="hint" data-t="areaN">यह जानकारी शिकायत और पत्रों में स्थान के रूप में अपने-आप भरती है।</p>
+  </section>
+  <section class="card">
+    <h2 data-t="lookH">अपने प्रतिनिधि और अधिकारी कैसे खोजें</h2>
+    <ol class="steps" id="look"></ol>
+    <p class="warnt" data-t="lookN">फ़ोन और ईमेल बदलते रहते हैं — उपयोग से पहले आधिकारिक वेबसाइट से मिला लें।</p>
+  </section>
+</div>
+<div class="col">
+  <section class="card">
+    <div class="hd"><h2 data-t="myRepsH">मेरे प्रतिनिधि और अधिकारी</h2><span class="msg" data-t="privN">निजी रूप से सेव होता है</span></div>
+    <div class="reps" id="reps"></div>
+  </section>
+  <div data-slot="me-reps"></div>
+  <section class="card" id="letCard" aria-labelledby="h-let">
+    <h2 id="h-let" data-t="letH">प्रतिनिधि या अधिकारी को पत्र</h2>
+    <div class="grid2">
+      <div class="field"><label for="letTo" data-t="letToL">किसे</label><select id="letTo"></select></div>
+      <div class="field"><label for="letAbout" data-t="letAboutL">किस विषय पर</label><select id="letAbout"></select></div>
+      <div class="field full"><label for="letExtra" data-t="letExtraL">और कुछ जोड़ना हो (वैकल्पिक)</label><textarea id="letExtra" rows="2"></textarea></div>
+    </div>
+    <div class="paper"><pre class="lt" id="letOut"></pre></div>
+    <div class="row"><button class="btn pri" id="letCopy" type="button" data-t="letCopy">पत्र कॉपी करें</button><a class="btn" id="letMail" hidden data-t="letMail">ईमेल ऐप में खोलें</a><button class="btn dl" id="letPdf" type="button" hidden data-t="makePdf">PDF बनाएँ</button></div>
+    <p class="hint" id="letNote"></p>
+  </section>
+</div>
+</div>
+</main>
+
+<style>
+.qs{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:q}
+.qs li{display:grid;grid-template-columns:22px minmax(0,1fr) 40px;gap:4px 8px;align-items:start;counter-increment:q}
+.qs li::before{content:counter(q);font-weight:700;font-size:14px;color:var(--acc);padding-top:11px;text-align:right}
+.qs textarea{min-height:66px}
+.qs .x{width:40px;height:44px;border:0;background:none;font-size:22px;line-height:1;color:var(--mute);cursor:pointer;border-radius:10px}
+.qs .x:hover{color:var(--warn);background:var(--warn-soft)}
+.qs .lint{grid-column:2/4;margin:0;font-size:13.5px;color:var(--warn)}
+.qs .lint:empty{display:none}
+.opts{display:grid;gap:8px}
+.cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:8px;font-size:14px}
+.cv ul{margin:4px 0 0;padding-left:18px}
+.how{margin:0;padding-left:22px;display:grid;gap:8px}
+.how li::marker{color:var(--acc);font-weight:700}
+.out{border:1px solid var(--line);border-radius:18px;background:var(--bg2);padding:clamp(14px,2vw,20px);display:grid;gap:14px;scroll-margin-top:80px}
+.meter{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;font-size:13px}
+.meter .bar{height:6px;border-radius:3px;background:var(--track);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--acc);transition:width .25s}
+.meter.over i{background:var(--warn)}
+.meter b{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
+.meter.over b{color:var(--warn)}
+.boxt{min-height:260px;background:var(--paper)}
+.note{margin:0;font-size:13.5px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--field);color:var(--mute)}
+.note.bad{border-color:var(--warn);color:var(--warn);background:var(--warn-soft)}
+.out .paper{padding-top:50px}
+.stamp{position:absolute;top:14px;right:16px;transform:rotate(-4deg);border:1.5px solid var(--acc);color:var(--acc);border-radius:8px;padding:1px 10px;font-weight:700;font-size:13px}
+</style>
+<main class="view" id="v-rti" hidden aria-labelledby="h-q">
+<div class="two">
+<div class="col">
+<section class="card">
+  <div class="hd"><h2 id="h-q" data-t="qH">RTI में कौन-सी सूचना चाहिए?</h2><span class="tag" id="sampleTag" data-t="rSample">उदाहरण — बदलें या टेम्पलेट चुनें</span></div>
+  <div class="ai" id="aiBox" hidden>
+    <label for="aiIn" data-t="aiL">अपनी बात अपने शब्दों में लिखो — AI सही RTI सवाल बना देगा।</label>
+    <textarea id="aiIn" rows="3" data-tp="aiP"></textarea>
+    <div class="row"><button class="btn pri" id="aiGo" type="button" data-t="aiGo">सवाल बनाओ</button><button class="btn" id="aiStop" type="button" hidden data-t="stop">रोको</button><span class="msg" id="aiMsg" aria-live="polite"></span></div>
+    <ul class="warns" id="aiWarn"></ul>
+  </div>
+  <div class="field"><span class="hint" data-t="tplL">या एक टेम्पलेट चुनो:</span><div class="chips" id="tpl"></div><p class="hint" id="tplTip" aria-live="polite"></p></div>
+  <ol class="qs" id="qs"></ol>
+  <div class="row"><button class="btn" id="addQ" type="button" data-t="addQ">+ सवाल जोड़ो</button><button class="btn ghost" id="clearQ" type="button" data-t="clearQ">नया RTI शुरू करो</button></div>
+  <div class="opts">
+    <label class="chk"><input type="checkbox" id="oCert"> <span data-t="oCert">दस्तावेज़ों की प्रमाणित प्रतियाँ माँगो</span></label>
+    <label class="chk"><input type="checkbox" id="oMail"> <span data-t="oMail">ईमेल पर भी माँगो</span></label>
+    <label class="chk"><input type="checkbox" id="oInsp"> <span data-t="oInsp">रिकॉर्ड ख़ुद देखने (निरीक्षण) का मौका माँगो</span></label>
+  </div>
+  <div class="field"><span class="hint" data-t="letLang">आवेदन की भाषा</span><div class="seg" id="lang"><button type="button" data-v="hi" lang="hi">हिंदी</button><button type="button" data-v="en" lang="en">English</button></div></div>
+</section>
+<section class="card" aria-labelledby="h-a">
+  <h2 id="h-a" data-t="aH">किससे पूछना है?</h2>
+  <div class="seg" id="lvl"><button type="button" data-v="central" data-t="central">केंद्र सरकार</button><button type="button" data-v="state" data-t="stateG">राज्य सरकार</button></div>
+  <p class="hint" id="lvlHint"></p>
+  <div class="field" id="stWrap"><label for="st" data-t="whichSt">कौन सा राज्य?</label><select id="st"></select><p class="hint" id="stInfo"></p></div>
+  <div class="field"><label for="auth" data-t="authL">विभाग / लोक प्राधिकरण</label><input id="auth" list="authList" autocomplete="off"><datalist id="authList"></datalist><p class="warnt" id="authHint"></p></div>
+  <div class="field"><label for="pio"><span data-t="pioL">PIO दफ़्तर का पता</span> <span class="hint" data-t="pioH">(डाक के लिए — विभाग की वेबसाइट के RTI पेज पर मिलता है)</span></label><textarea id="pio" rows="2"></textarea></div>
+  <details class="help"><summary data-t="cvS">केंद्र या राज्य — कैसे पता करें?</summary>
+    <div class="cv">
+      <div><b data-t="central">केंद्र सरकार</b><ul><li data-t="cv1">पासपोर्ट, PF (EPFO), इनकम टैक्स, GST</li><li data-t="cv2">रेलवे, डाकघर, आधार (UIDAI)</li><li data-t="cv3">CBSE, UPSC, SSC, केंद्रीय विद्यालय, केंद्रीय विश्वविद्यालय, AIIMS</li><li data-t="cv4">SBI, LIC जैसे PSU, नेशनल हाईवे (NHAI), सेना</li></ul></div>
+      <div><b data-t="stateG">राज्य सरकार</b><ul><li data-t="cs1">नगर निगम / नगर परिषद, ग्राम पंचायत</li><li data-t="cs2">पुलिस, अंचल / ज़मीन के रिकॉर्ड, राशन</li><li data-t="cs3">बिजली कंपनी, परिवहन (RTO), ग्रामीण सड़क</li><li data-t="cs4">विकास प्राधिकरण, राज्य बोर्ड, राज्य विश्वविद्यालय, ज़िला अस्पताल</li></ul></div>
+    </div>
+    <p class="hint" data-t="cvN">ग़लत जगह चला गया तो भी PIO को धारा 6(3) में 5 दिन में सही दफ़्तर को भेजना होता है — पर केंद्र का पोर्टल सिर्फ़ केंद्रीय विभाग लेता है।</p>
+  </details>
+</section>
+<div data-slot="me-rti"></div>
+<section class="card" aria-labelledby="h-f">
+  <h2 id="h-f" data-t="fH">कैसे भेजोगे?</h2>
+  <div class="seg" id="mode"><button type="button" data-v="online" data-t="online">ऑनलाइन पोर्टल</button><button type="button" data-v="post" data-t="post">डाक से</button></div>
+  <ol class="how" id="how"></ol>
+</section>
+</div>
+<aside class="out sticky" id="out" aria-labelledby="h-o">
+  <div class="hd"><h2 id="h-o" data-t="oH">आपका RTI</h2><div class="seg" id="tab"><button type="button" data-v="box" data-t="tabBox">पोर्टल टेक्स्ट</button><button type="button" data-v="letter" data-t="tabLetter">आवेदन / PDF</button></div></div>
+  <div id="tBox" class="field">
+    <div class="meter" id="meter"><div class="bar"><i id="mBar"></i></div><b id="mTxt">0 / 3000</b></div>
+    <label for="boxTxt" class="hint" data-t="boxL">“Text for RTI Request application” बॉक्स के लिए — पोर्टल सिर्फ़ A-Z, 0-9 और , . - _ ( ) / @ : &amp; ? \ % लेता है, बाकी अक्षर अपने-आप ठीक हो जाते हैं।</label>
+    <textarea id="boxTxt" class="boxt" readonly></textarea>
+    <p class="note" id="boxNote" hidden></p>
+    <div class="row"><button class="btn pri" id="cpBox" type="button" data-t="cpBox">कॉपी करो</button><button class="btn" id="cpShort" type="button" hidden data-t="cpShort">छोटा टेक्स्ट कॉपी करो</button><a class="btn" id="goPortal" href="https://rtionline.gov.in/" target="_blank" rel="noopener" data-t="goPortal">पोर्टल खोलो ↗</a></div>
+  </div>
+  <div id="tLetter" class="field" hidden>
+    <div class="paper"><span class="stamp" id="stamp" lang="hi">₹10 शुल्क</span><pre class="lt" id="letter"></pre></div>
+    <div class="row"><button class="btn pri dl" id="pdfL" type="button" hidden data-t="makePdf">PDF बनाओ</button><button class="btn" id="cpL" type="button" data-t="cpL">टेक्स्ट कॉपी करो</button></div>
+    <p class="hint" id="pdfHint" data-t="pdfHint">PDF का नाम बिना स्पेस के बनता है, ताकि पोर्टल के “Supporting document” में सीधे अपलोड हो (सीमा 1 MB)।</p>
+  </div>
+</aside>
+</div>
+</main>
+
+<section class="card" id="meCard" aria-labelledby="h-me">
+  <div class="hd"><h2 id="h-me" data-t="meH">आपकी जानकारी</h2><span class="msg" id="saveMsg" aria-live="polite"></span></div>
+  <div class="grid2">
+    <div class="field"><label for="mName" data-t="mNameL">पूरा नाम</label><input id="mName" data-k="name" autocomplete="name"></div>
+    <div class="field"><label for="mMob" data-t="mMobL">मोबाइल</label><input id="mMob" data-k="mob" inputmode="tel" autocomplete="tel"></div>
+    <div class="field full"><label for="mAddr" data-t="mAddrL">पता</label><textarea id="mAddr" data-k="addr" rows="2" autocomplete="street-address"></textarea></div>
+    <div class="field"><label for="mPin" data-t="mPinL">पिन कोड</label><input id="mPin" data-k="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code"></div>
+    <div class="field"><label for="mMail" data-t="mMailL">ईमेल</label><input id="mMail" data-k="mail" type="email" autocomplete="email"></div>
+    <div class="field"><label for="mPlace"><span data-t="mPlaceL">शहर</span> <span class="hint" data-t="mPlaceH">(पत्र के नीचे)</span></label><input id="mPlace" data-k="place" autocomplete="address-level2"></div>
+  </div>
+  <label class="chk"><input type="checkbox" id="mBpl"> <span data-t="bpl">मैं BPL (ग़रीबी रेखा से नीचे) हूँ — फ़ीस माफ़, BPL कार्ड की कॉपी लगानी होगी</span></label>
+</section>
+
+<style>
+.addr{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));align-items:end;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--field);box-shadow:var(--shadow)}
+.addr .chk{align-self:center}
+.addr .kind{grid-column:1/-1}
+.rlist{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.rc{border:1px solid var(--line);border-radius:18px;background:var(--field);box-shadow:var(--shadow);padding:16px;display:grid;gap:10px;align-content:start}
+.rc.smp{border-style:dashed;box-shadow:none}
+.rh{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.kb{font-size:12px;font-weight:700;color:var(--acc);margin-right:6px;letter-spacing:.02em}
+.pill{flex:none;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.pill.wait{color:var(--acc);background:var(--acc-soft)}
+.pill.due{color:var(--warn-ink);background:var(--warn)}
+.pill.ok{color:var(--ok);background:var(--bg2)}
+.sub{margin:0;font-size:13.5px;color:var(--mute);overflow-wrap:anywhere}
+.tlw{position:relative;padding:5px 0}
+.tl{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--track)}
+.tl span{height:100%}
+.tl .a{background:var(--acc)}
+.tl .b{background:var(--amber)}
+.tl .c{background:var(--warn)}
+.tl .d{background:var(--line2)}
+.now{position:absolute;top:1px;bottom:1px;width:4px;margin-left:-2px;border-radius:2px;background:var(--ink)}
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:14px}
+.dates span{display:block;color:var(--mute);font-size:12.5px}
+.dates b{white-space:nowrap;font-weight:600}
+.next{margin:0;font-weight:500;font-size:14.5px}
+.next.due{color:var(--warn)}
+details.upd summary{cursor:pointer;color:var(--acc);font-weight:600;font-size:14px;padding:6px 0}
+.ug{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin-top:6px}
+.ug label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.apl{border:1px solid var(--warn);border-radius:18px;background:var(--field);box-shadow:var(--shadow);padding:clamp(16px,2.4vw,24px);display:grid;gap:14px;scroll-margin-top:80px}
+.apl .cols{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+legend{font-weight:600;margin-bottom:6px;padding:0}
+#v-track{display:grid;gap:16px}
+#v-track[hidden]{display:none}
+</style>
+<main class="view" id="v-track" hidden aria-labelledby="h-t">
+  <div class="hd"><h2 id="h-t" data-t="trH">मेरी शिकायतें, RTI और समय-सीमा</h2><div class="row"><span class="tag" id="trkTag" data-t="trTag">उदाहरण — पहली प्रविष्टि जोड़ते ही हट जाएँगे</span><button class="btn" id="trExp" type="button" hidden data-t="trExp">CSV डाउनलोड करें</button></div></div>
+  <form class="addr" id="addR">
+    <div class="kind"><div class="seg" id="rKind"><button type="button" data-v="cmp" data-t="kCmp">शिकायत</button><button type="button" data-v="rti">RTI</button></div></div>
+    <div class="field"><label for="rAuth" id="rAuthL"></label><input id="rAuth"></div>
+    <div class="field onlyC"><label for="rP" data-t="rPL">कहाँ दर्ज की</label><select id="rP"></select></div>
+    <div class="field onlyC"><label for="rDays" data-t="rDaysL">कितने दिन में जवाब</label><input id="rDays" type="number" min="1" max="365" inputmode="numeric"></div>
+    <div class="field onlyR"><label for="rMode" data-t="rModeL">कैसे भेजा</label><select id="rMode"><option value="online"></option><option value="post"></option></select></div>
+    <div class="field"><label for="rDate" data-t="rDateL">दर्ज / डिलीवरी की तारीख़</label><input id="rDate" type="date"></div>
+    <div class="field"><label for="rReg" data-t="rRegL">रजिस्ट्रेशन / स्पीड पोस्ट नंबर</label><input id="rReg" autocomplete="off"></div>
+    <label class="chk onlyR"><input type="checkbox" id="rLife"> <span data-t="rLife">जान या आज़ादी का मामला (48 घंटे)</span></label>
+    <label class="chk onlyR"><input type="checkbox" id="rApio"> <span data-t="rApio">APIO को दिया (+5 दिन)</span></label>
+    <button class="btn pri" type="submit" data-t="rAdd">ट्रैकर में जोड़ो</button>
+  </form>
+  <div class="rlist" id="rList"></div>
+  <div class="apl" id="apl" hidden>
+    <div class="hd"><h3 id="aplT"></h3><button class="btn ghost" id="aplX" type="button" data-t="close">बंद करो</button></div>
+    <div class="cols">
+      <div class="field">
+        <fieldset id="aplG"><legend data-t="aplWhy">अपील क्यों?</legend></fieldset>
+        <div class="field"><label for="aplNote" data-t="aplNoteL">किस सवाल का जवाब नहीं मिला, या और कुछ (वैकल्पिक)</label><textarea id="aplNote" rows="3"></textarea></div>
+        <p class="hint" data-t="aplHint">केंद्र में पहली अपील की कोई फ़ीस नहीं। ऑनलाइन अपील के लिए मूल रजिस्ट्रेशन नंबर और वही ईमेल चाहिए; पोर्टल पर “Submit First Appeal” चुनें। कुछ राज्य अपील फ़ीस लेते हैं।</p>
+      </div>
+      <div class="field">
+        <div class="paper"><pre class="lt" id="aplOut"></pre></div>
+        <p class="hint" id="aplCnt"></p>
+        <div class="row"><button class="btn pri" id="aplCp" type="button" data-t="copy">कॉपी करो</button><button class="btn dl" id="aplPdf" type="button" hidden data-t="makePdf">PDF बनाओ</button><a class="btn" href="https://rtionline.gov.in/" target="_blank" rel="noopener" data-t="goPortal">पोर्टल खोलो ↗</a></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<style>
+#v-help{display:grid;gap:20px}
+#v-help[hidden]{display:none}
+.hlbar{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));align-items:end}
+.hg{display:grid;gap:12px}
+.hg>h3{font-size:17px}
+.hcards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+.hc{border:1px solid var(--line);border-radius:16px;background:var(--field);box-shadow:var(--shadow);padding:14px 16px;display:grid;gap:6px;align-content:start}
+.hc.mine{border-color:var(--acc-line);background:var(--acc-soft);box-shadow:none}
+.hc h4{margin:0;font-size:16px;font-weight:600;line-height:1.3}
+.hc p{margin:0 0 4px;font-size:14px;color:var(--mute)}
+.stl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 24px;margin:8px 0 0;padding:0;list-style:none}
+.stl li{display:grid;gap:4px;padding:12px 0;border-bottom:1px solid var(--line);align-content:start}
+.stl li.mine b{color:var(--acc)}
+.stl li b{font-weight:600}
+.stl li span{font-size:14px;color:var(--mute);overflow-wrap:anywhere}
+.stl .links{margin-top:4px}
+.stx summary{cursor:pointer;padding:4px 0}
+.stx summary h3{display:inline;font-size:17px}
+.stx summary .count{margin-left:6px}
+.foot{padding:12px max(4vw,16px) 28px;color:var(--mute);font-size:13px}
+.foot .in{max-width:1240px;margin:0 auto;display:grid;gap:4px;border-top:1px solid var(--line);padding-top:16px}
+.foot p{margin:0;max-width:90ch}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:14px;padding:8px 8px 8px 16px;display:flex;gap:8px;align-items:center;z-index:6;font-size:14px;width:max-content;max-width:calc(100% - 32px);box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.toast button{background:none;border:0;color:var(--bg);text-decoration:underline;font-weight:700;cursor:pointer;min-height:40px;padding:0 10px}
+@media(min-width:760px){.toast{bottom:28px}}
+</style>
+<main class="view" id="v-help" hidden aria-labelledby="h-help">
+  <div class="field"><h2 id="h-help" data-t="hlH">हेल्पलाइन</h2><p class="hint" data-t="hlS">नंबर पर टैप करें, सीधे कॉल।</p></div>
+  <div class="hlbar"><div class="field"><label for="hlQ" data-t="hlQ">खोजें</label><input id="hlQ" type="search" autocomplete="off" data-tp="hlQP"></div><div class="field"><label for="hSt" data-t="hlSt">आपका राज्य</label><select id="hSt"></select></div></div>
+  <div id="hlList" class="hg"></div>
+  <p class="hint" id="hlNone" hidden data-t="hlNone">कुछ नहीं मिला।</p>
+</main>
+<footer class="foot"><div class="in"><p data-t="footA">स्वतंत्र सहायक, सरकारी ऐप नहीं।</p><p data-t="footB">आपात स्थिति: 112</p></div></footer>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clone=x=>JSON.parse(JSON.stringify(x));
+const C=window.claude||null;
+
+/* dates: local calendar days only */
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const pd=s=>{if(!s||!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const diff=(a,b)=>Math.round((b-a)/864e5);
+const dmy=d=>pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear();
+const len=t=>t.length+(t.match(/\n/g)||[]).length;
+
+/* ---------- language ---------- */
+let L=(()=>{try{return localStorage.getItem('nagrik.lang')==='en'?'en':'hi'}catch(e){return'hi'}})();
+const tx=p=>Array.isArray(p)?(L==='hi'?p[0]:p[1]):String(p??'');
+const n2=n=>n.toLocaleString(L==='hi'?'hi-IN':'en-IN');
+const fmt=d=>d?d.toLocaleDateString(L==='hi'?'hi-IN':'en-IN',{day:'numeric',month:'short',year:'numeric'}):'—';
+const D={
+ appT:['नागरिक साथी','Nagrik Saathi'],appS:['शिकायत, RTI और समय-सीमा — एक जगह।','Complaints, RTI and deadlines — in one place.'],
+ navC:['शिकायत','Complaint'],navR:['जन-प्रतिनिधि','Representatives'],navRs:['प्रतिनिधि','Reps'],navT:['ट्रैकर','Tracker'],navH:['हेल्पलाइन','Helplines'],
+ cQ:['क्या समस्या है?','What’s the problem?'],g1:['सार्वजनिक सेवाएँ','Public services'],g2:['पैसा, पहचान और अन्य','Money, ID and more'],
+ stateL:['राज्य','State / UT'],pickSt:['— राज्य चुनें —','— Choose a state —'],
+ routeH:['कहाँ शिकायत करें','Where to complain'],keepH:['साथ में क्या रखें','Keep ready'],
+ draftH:['शिकायत पत्र','Complaint'],cAiL:['अपने शब्दों में लिखें — AI खाने भर देगा','Describe it — AI fills the form'],
+ cAiP:['जैसे: गाँव की मुख्य सड़क महीनों से टूटी है…','E.g. Our main road has been broken for months…'],cAiGo:['भरें','Fill'],stop:['रोकें','Stop'],
+ cVillL:['गाँव / मोहल्ला','Village / locality'],cGpL:['पंचायत / वार्ड','Panchayat / ward'],cBlockL:['ब्लॉक / तहसील','Block / tehsil'],cDistL:['ज़िला','District'],
+ cProbL:['समस्या','Problem'],cSinceL:['कब से','Since when'],cImpactL:['किन पर असर','Who’s affected'],cDemandL:['माँग','Request'],
+ cVillP:['जैसे: रामपुर','e.g. Rampur'],cGpP:['पंचायत या वार्ड','Panchayat or ward'],cProbP:['जैसे: मुख्य सड़क पर गहरे गड्ढे','e.g. deep potholes on the main road'],
+ cSinceP:['जैसे: छह महीने','e.g. six months'],cImpactP:['जैसे: स्कूली बच्चे, मरीज़','e.g. schoolchildren, patients'],cDemandP:['जैसे: सड़क की मरम्मत','e.g. repair the road'],
+ cCopy:['कॉपी करें','Copy'],cToTrack:['ट्रैकर में जोड़ें','Add to Tracker'],cClear:['नया','New'],
+ cPostH:['सोशल मीडिया पोस्ट','Social post'],cPostCopy:['पोस्ट कॉपी करें','Copy post'],
+ areaH:['मेरा क्षेत्र','My area'],aDistL:['ज़िला','District'],aBlockL:['ब्लॉक / तहसील','Block / tehsil'],aGpL:['पंचायत / वार्ड','Panchayat / ward'],aVillL:['गाँव / मोहल्ला','Village / locality'],
+ aAcL:['विधानसभा क्षेत्र','Assembly seat'],aPcL:['लोकसभा क्षेत्र','Lok Sabha seat'],aAcP:['वोटर ID से देखें','From your voter ID'],aPcP:['वोटर ID से देखें','From your voter ID'],
+ areaN:['शिकायत और पत्रों में अपने-आप भरता है।','Fills in your complaints and letters.'],
+ lookH:['प्रतिनिधि कैसे खोजें','Find your representatives'],lookN:['उपयोग से पहले नंबर आधिकारिक साइट पर जाँच लें।','Check numbers on the official site before use.'],
+ myRepsH:['मेरे प्रतिनिधि','My representatives'],privN:['निजी','Private'],
+ letH:['पत्र लिखें','Write a letter'],letToL:['किसे','To'],letAboutL:['विषय','About'],letExtraL:['अतिरिक्त बात (वैकल्पिक)','Note (optional)'],
+ letCopy:['कॉपी करें','Copy'],letMail:['ईमेल करें','Email'],makePdf:['PDF','PDF'],
+ qH:['कौन-सी सूचना चाहिए?','What do you want to know?'],rSample:['उदाहरण','Example'],
+ aiL:['अपने शब्दों में लिखें — AI प्रश्न बना देगा','Describe it — AI drafts the questions'],aiP:['जैसे: PF क्लेम दो महीने से अटका है…','E.g. My PF claim is stuck for two months…'],aiGo:['प्रश्न बनाएँ','Draft'],
+ tplL:['टेम्पलेट:','Templates:'],addQ:['+ प्रश्न','+ Question'],clearQ:['नया RTI','New RTI'],
+ oCert:['प्रमाणित प्रतियाँ माँगें','Ask for certified copies'],oMail:['ईमेल पर भी','By email too'],oInsp:['अभिलेखों का निरीक्षण','Inspect the records'],
+ letLang:['भाषा','Language'],aH:['किस विभाग से?','Which department?'],central:['केंद्र','Central'],stateG:['राज्य','State'],
+ whichSt:['कौन-सा राज्य?','Which state?'],authL:['विभाग','Department'],pioL:['PIO का पता','PIO address'],pioH:['(डाक के लिए)','(for post)'],
+ cvS:['केंद्र या राज्य?','Central or state?'],
+ cv1:['पासपोर्ट, PF (EPFO), आयकर, GST','Passport, PF (EPFO), income tax, GST'],cv2:['रेलवे, डाकघर, आधार, दूरसंचार','Railways, post office, Aadhaar, telecom'],cv3:['CBSE, UPSC, SSC, केंद्रीय विद्यालय, AIIMS','CBSE, UPSC, SSC, Kendriya Vidyalaya, AIIMS'],cv4:['SBI, LIC, राष्ट्रीय राजमार्ग, सेना','SBI, LIC, National Highways, armed forces'],
+ cs1:['नगर निकाय, ग्राम पंचायत','Municipal bodies, panchayats'],cs2:['पुलिस, भूमि अभिलेख, राशन','Police, land records, ration'],cs3:['बिजली कंपनी, RTO, ग्रामीण सड़कें','Power company, RTO, rural roads'],cs4:['राज्य बोर्ड व विश्वविद्यालय, ज़िला अस्पताल','State boards and universities, district hospitals'],
+ cvN:['ग़लत कार्यालय को मिला तो PIO 5 दिन में सही जगह भेजता है (धारा 6(3))।','A wrong office must forward it within 5 days (Section 6(3)).'],
+ meH:['आपकी जानकारी','Your details'],mNameL:['पूरा नाम','Full name'],mMobL:['मोबाइल','Mobile'],mAddrL:['पता','Address'],mPinL:['पिन कोड','PIN code'],mMailL:['ईमेल','Email'],mPlaceL:['स्थान','Place'],mPlaceH:['(पत्र के अंत में)','(signs off letters)'],
+ bpl:['BPL — RTI शुल्क माफ़ (कार्ड की प्रति लगेगी)','BPL — no RTI fee (attach card copy)'],
+ fH:['कैसे भेजेंगे?','Send by'],online:['ऑनलाइन','Online'],post:['डाक','Post'],
+ oH:['आपका आवेदन','Your application'],tabBox:['पोर्टल टेक्स्ट','Portal text'],tabLetter:['आवेदन / PDF','Letter / PDF'],
+ boxL:['पोर्टल के बॉक्स के लिए — केवल अनुमत अक्षरों में।','For the portal box — allowed characters only.'],
+ cpBox:['कॉपी करें','Copy'],cpShort:['छोटा टेक्स्ट कॉपी करें','Copy short text'],goPortal:['पोर्टल खोलें ↗','Open portal ↗'],cpL:['कॉपी करें','Copy'],copy:['कॉपी करें','Copy'],
+ pdfHint:['PDF बिना स्पेस वाले नाम से बनती है — पोर्टल पर सीधे अपलोड (1 MB तक)।','The PDF name has no spaces — it uploads straight to the portal (up to 1 MB).'],
+ trH:['शिकायतें और RTI','Complaints and RTIs'],trTag:['उदाहरण','Examples'],trExp:['CSV','CSV'],
+ kCmp:['शिकायत','Complaint'],rPL:['कहाँ दर्ज की','Filed on'],rDaysL:['कितने दिन में','Due in (days)'],rModeL:['कैसे भेजा','Sent by'],
+ rDateL:['तारीख़','Date'],rRegL:['पंजीकरण संख्या','Registration no.'],
+ rLife:['जीवन / स्वतंत्रता का मामला (48 घंटे)','Life or liberty (48 hours)'],rApio:['APIO को दिया (+5 दिन)','Given to APIO (+5 days)'],rAdd:['जोड़ें','Add'],
+ aplWhy:['अपील का आधार','Grounds'],aplNoteL:['टिप्पणी (वैकल्पिक)','Note (optional)'],
+ aplHint:['केंद्र में पहली अपील निःशुल्क — मूल पंजीकरण संख्या और वही ईमेल चाहिए। कुछ राज्य शुल्क लेते हैं।','First appeals to central bodies are free — you need the original registration number and email. Some states charge a fee.'],
+ close:['बंद करें','Close'],
+ hlH:['हेल्पलाइन','Helplines'],hlS:['नंबर पर टैप करें, सीधे कॉल।','Tap a number to call.'],
+ hlQ:['खोजें','Search'],hlQP:['जैसे: बिजली, 1930, बीमा','e.g. electricity, 1930, insurance'],hlSt:['आपका राज्य','Your state'],
+ hlNone:['कुछ नहीं मिला। CPGRAMS आज़माएँ।','Nothing found. Try CPGRAMS.'],
+ footA:['स्वतंत्र सहायक, सरकारी ऐप नहीं। जानकारी दिसंबर 2026 में जाँची गई — उपयोग से पहले आधिकारिक साइट पर पुष्टि करें।','Independent helper, not a government app. Checked December 2026 — confirm on official sites before use.'],
+ footB:['आपात स्थिति: 112','Emergency: 112']
+};
+const M={
+ saved:['सेव · केवल आपको दिखता है','Saved · only you see it'],savedAcc:['आपके अकाउंट में सेव','Saved to your account'],loading:['लोड हो रहा है…','Loading…'],
+ slow:['सेव डेटा तक पहुँच नहीं — इंटरनेट मिलते ही सेव होगा','Can’t reach saved data — will save when back online'],local:['इस ब्राउज़र में सेव','Saved in this browser'],
+ quota:['जगह भर गई — पुरानी प्रविष्टियाँ हटाएँ','Storage full — remove old entries'],notSaved:['सेव नहीं हुआ — दोबारा बदलें','Not saved — change it again'],
+ copied:['कॉपी हो गया ✓','Copied ✓'],copyFail:['कॉपी नहीं हुआ — टेक्स्ट दबाकर चुनें','Couldn’t copy — press and hold to select'],
+ pdfBusy:['PDF बन रहा है…','Making PDF…'],pdfSaved:['PDF सेव हो गया','PDF saved'],pdfBig:[' — पर 1 MB से बड़ा',' — but over 1 MB'],pdfDecl:['सेव रद्द','Save cancelled'],
+ pdfHost:['इस ऐप में फ़ाइल सेव नहीं होती — ब्राउज़र में खोलें','This app can’t save files — open it in a browser'],pdfLib:['PDF टूल लोड नहीं हुआ — दोबारा कोशिश करें','PDF tool didn’t load — try again'],
+ pdfFail:['PDF नहीं बना — टेक्स्ट कॉपी करें','Couldn’t make the PDF — copy the text'],noDl:['PDF के लिए टेक्स्ट कॉपी करके किसी डॉक्यूमेंट ऐप से प्रिंट करें।','For a PDF, paste the text into a document app and print.'],
+ think:['तैयार हो रहा है… 10–40 सेकंड।','Working… 10–40 seconds.'],tooShort:['थोड़ा और लिखें — क्या, कब, कहाँ।','A little more — what, when, where.'],
+ aiDone:['तैयार — एक बार पढ़ लें।','Done — give it a read.'],rate:['अभी अनुरोध बहुत हैं — थोड़ी देर बाद।','Too many requests — try shortly.'],
+ bad:['उत्तर ठीक नहीं आया — दोबारा कोशिश करें।','That didn’t work — try again.'],refused:['इस विषय पर AI मदद नहीं कर सकता — टेम्पलेट लें।','AI can’t help here — use a template.'],
+ signin:['कृपया दोबारा साइन इन करें।','Please sign in again.'],err:['कुछ गड़बड़ हुई — दोबारा कोशिश करें।','Something went wrong — try again.'],
+ tpl:['टेम्पलेट लगा','Template applied'],undo:['वापस लाएँ','Undo'],qGone:['प्रश्न हटाया','Question removed'],newRti:['नया RTI','New RTI'],newCmp:['नया मसौदा','New draft'],
+ added:['जुड़ गया — अपेक्षित तारीख़ ','Added — due '],gone:['हटा दिया','Removed'],rtiReady:['RTI तैयार — एक बार जाँच लें','RTI drafted — please check'],letReady:['पत्र तैयार','Letter ready'],
+ fillReg:['अब पंजीकरण संख्या भरें','Now enter the registration number'],csv:['CSV सेव हो गई','CSV saved']
+};
+const t=k=>D[k]?tx(D[k]):k;
+const press=(sel,v)=>{for(const b of $$(sel+' button'))b.setAttribute('aria-pressed',String(b.dataset.v===v))};
+
+/* ---------- reference data (checked against official sources, December 2026) ---------- */
+const LK={
+ sahyog:['https://sahyog.bihar.gov.in/','sahyog.bihar.gov.in'],lok:['https://lokshikayat.bihar.gov.in/','lokshikayat.bihar.gov.in'],cpg:['https://pgportal.gov.in/','pgportal.gov.in'],
+ rwd:['https://play.google.com/store/search?q=Hamara%20Bihar%20Hamari%20Sadak&c=apps',['Play Store पर ऐप','App on Play Store']],
+ meri:['https://play.google.com/store/apps/details?id=com.cdac.pmgsy.citizen',['मेरी सड़क ऐप','Meri Sadak app']],nhaiA:['https://play.google.com/store/search?q=Rajmargyatra&c=apps','Play Store'],
+ nhaiI:['https://apps.apple.com/in/app/rajmargyatra/id6449488412','App Store'],phed:['https://phedcgrc.in/','phedcgrc.in'],
+ rail:['https://railmadad.indianrailways.gov.in/','railmadad.indianrailways.gov.in'],rbi:['https://cms.rbi.org.in/','cms.rbi.org.in'],nch:['https://consumerhelpline.gov.in/','consumerhelpline.gov.in'],
+ ncrp:['https://cybercrime.gov.in/','cybercrime.gov.in'],chakshu:['https://sancharsaathi.gov.in/sfc/',['संचार साथी — चक्षु','Sanchar Saathi — Chakshu']],ss:['https://www.sancharsaathi.gov.in/','sancharsaathi.gov.in'],
+ bima:['https://bimabharosa.irdai.gov.in/','bimabharosa.irdai.gov.in'],epf:['https://epfigms.gov.in/','epfigms.gov.in'],
+ uidai:[['https://myaadhaar.uidai.gov.in/grievance-feedback/hi_IN','https://myaadhaar.uidai.gov.in/grievance-feedback/en_IN'],'myaadhaar.uidai.gov.in'],
+ cvc:['https://portal.cvc.gov.in/','portal.cvc.gov.in'],rtiS:['https://rti.dopt.gov.in/rtistatelink.html',['राज्यों की RTI साइटें (DoPT)','State RTI sites (DoPT)']],
+ eci:['https://electoralsearch.eci.gov.in/','electoralsearch.eci.gov.in'],ls:['https://sansad.in/ls','sansad.in'],igod:['https://igod.gov.in/','igod.gov.in'],
+ prs:['https://prsindia.org/mlatrack','PRS MLA Track'],egs:['https://egramswaraj.gov.in/','egramswaraj.gov.in']
+};
+const hostOf=u=>String(u).replace(/^https?:\/\/(www\.)?/,'').replace(/\/.*$/,'');
+const W={today:['आज','Today'],now:['तुरंत','Now'],h24:['24 घंटे में','Within 24 hours'],next:['न सुलझे तो','If unresolved'],hear:['सुनवाई चाहिए तो','For a hearing'],d30:['30 दिन बाद','After 30 days'],d14:['14 दिन बाद','After 14 days'],with:['साथ में','Alongside'],also:['यह भी','Also']};
+const ST={
+ pick:{w:W.next,h:['अपना राज्य चुनें','Choose your state'],p:['राज्य का पोर्टल यहाँ दिखेगा। तब तक CPGRAMS — यह हर राज्य तक पहुँचता है।','Your state portal shows here. Until then, CPGRAMS reaches every state.'],l:['cpg'],pk:'cpgrams'},
+ sahyog:{w:W.next,h:['सहयोग पोर्टल · 1100','Sahyog portal · 1100'],p:['बिहार सरकार — 30 दिन में निपटारे का प्रावधान।','Government of Bihar — disposal due in 30 days.'],l:['sahyog'],tel:'1100',pk:'sahyog'},
+ lok:{w:W.hear,h:['लोक शिकायत — सुनवाई का अधिकार','Lok Shikayat — right to a hearing'],p:['क़ानूनन 60 कार्य दिवस में निर्णय।','A decision within 60 working days, by law.'],l:['lok'],tel:'1800 345 6284',pk:'lok'},
+ cpg:{w:W.next,h:['CPGRAMS','CPGRAMS'],p:['केंद्र के सभी मंत्रालय और सभी राज्य · 21 दिन में निपटारा अपेक्षित।','All ministries and states · disposal expected in 21 days.'],l:['cpg'],pk:'cpgrams'},
+ praja:{w:W.next,h:['प्रजावाणी · हर सोमवार','Prajavani · every Monday'],p:['कलेक्टरेट और मंडल कार्यालय में; तारीख़ वाली रसीद मिलती है।','At the Collectorate and Mandal offices; you get a dated receipt.'],pk:'state'},
+ rti:{w:W.d30,h:['कार्रवाई नहीं? RTI डालें','No action? File an RTI'],p:['फ़ाइल कहाँ अटकी है और किसके पास — RTI से पूछें।','Ask where the file is stuck and with whom.'],act:'rti'},
+ rep:{w:W.with,h:['विधायक, सांसद, DM को लिखें','Write to your MLA, MP, DM'],p:['शिकायत संख्या और फ़ोटो के साथ।','With the complaint number and photos.'],act:'letter'},
+ rwd:{w:W.today,h:['हमारा बिहार हमारी सड़क ऐप','Hamara Bihar Hamari Sadak app'],p:['फ़ोटो के साथ, सीधे ग्रामीण कार्य विभाग को।','With photos, straight to the Rural Works Department.'],l:['rwd','meri'],pk:'rwd'},
+ meri:{w:W.today,h:['मेरी सड़क ऐप (PMGSY)','Meri Sadak app (PMGSY)'],p:['फ़ोटो के साथ; 10 दिन में दोबारा खोल सकते हैं।','With photos; reopen within 10 days.'],l:['meri'],pk:'merisadak'},
+ nhai:{w:W.today,h:['राजमार्गयात्रा ऐप · 1033','Rajmargyatra app · 1033'],p:['हाईवे की हर शिकायत, 24 घंटे।','Any highway issue, 24 hours.'],l:['nhaiA','nhaiI'],tel:'1033',pk:'nhai'},
+ power:{w:W.today,h:['बिजली शिकायत · 1912','Electricity · 1912'],p:['उपभोक्ता संख्या साथ रखें।','Keep your consumer number ready.'],tel:'1912',pk:'power'},
+ phed:{w:W.today,h:['PHED शिकायत पोर्टल','PHED grievance portal'],p:['नल-जल — पोर्टल, “स्वच्छ नीर” ऐप या WhatsApp।','Tap water — portal, “Swachh Neer” app or WhatsApp.'],l:['phed'],pk:'phed'},
+ civic:{w:W.today,h:['नगर निकाय / पंचायत को लिखित आवेदन','Written application to the municipality or panchayat'],p:['प्राप्ति-रसीद ज़रूर लें।','Always get an acknowledgement.'],pk:'office'},
+ stalledRti:{w:W.today,h:['पहले RTI: ख़र्च, तारीख़ें, रुकने का कारण','RTI first: money, dates, reason for stopping'],p:['तथ्य मिलें तो हर शिकायत मज़बूत होती है।','Facts make every later complaint stronger.'],act:'rti'},
+ stalledRep:{w:W.with,h:['DM, विधायक, सांसद को सुझाव सहित लिखें','Write to the DM, MLA, MP with a proposal'],p:['काम पूरा कराने या स्थल के बेहतर उपयोग का प्रस्ताव।','Ask to finish the work or propose a better use of the site.'],act:'letter'},
+ police:{w:W.today,h:['आपात: 112 · FIR न लिखे तो SP को','Emergency: 112 · FIR refused? Write to the SP'],p:['डाक से लिखित शिकायत — BNSS धारा 173(4)।','A written complaint by post — BNSS Section 173(4).'],tel:'112',pk:'office'},
+ rail:{w:W.today,h:['RailMadad · 139','RailMadad · 139'],p:['ट्रेन या स्टेशन की हर शिकायत।','Any train or station complaint.'],l:['rail'],tel:'139',pk:'rail'},
+ bank:{w:W.today,h:['पहले बैंक को लिखित शिकायत','First, write to the bank'],p:['शिकायत संख्या लें।','Get a complaint number.'],pk:'bank'},
+ rbi:{w:W.d30,h:['RBI लोकपाल (CMS)','RBI Ombudsman (CMS)'],p:['30 दिन में हल नहीं? निःशुल्क शिकायत।','Unresolved in 30 days? Complain free.'],l:['rbi'],pk:'rbi'},
+ nch:{w:W.today,h:['उपभोक्ता हेल्पलाइन · 1915','Consumer helpline · 1915'],p:['WhatsApp 8800001915 भी।','Also on WhatsApp 8800001915.'],l:['nch'],tel:'1915',pk:'nch'},
+ c1930:{w:W.now,h:['पैसा कटा? तुरंत 1930','Money lost? Call 1930 now'],p:['24 घंटे। ट्रांज़ैक्शन ID तैयार रखें — जल्दी रिपोर्ट, पैसा रुकने की बेहतर संभावना।','24 hours. Keep the transaction ID ready — the sooner, the better the chance.'],tel:'1930',pk:'ncrp'},
+ ncrp:{w:W.h24,h:['cybercrime.gov.in पर शिकायत पूरी करें','Complete it on cybercrime.gov.in'],p:['SMS में मिली संख्या से।','Using the number from the SMS.'],l:['ncrp'],pk:'ncrp'},
+ chakshu:{w:W.also,h:['फ़र्ज़ी कॉल / SMS: चक्षु','Fraud calls or SMS: Chakshu'],p:['पिछले 30 दिनों के संदेश। गए पैसे के लिए नहीं — उसके लिए 1930।','Messages from the last 30 days. Not for lost money — use 1930.'],l:['chakshu']},
+ ceir:{w:W.today,h:['चोरी / खोया फ़ोन ब्लॉक करें','Block a lost or stolen phone'],p:['संचार साथी पर; थाने में रिपोर्ट भी करें।','On Sanchar Saathi; also report it to the police.'],l:['ss']},
+ insurer:{w:W.today,h:['पहले बीमा कंपनी को लिखें','First, write to the insurer'],p:['14 दिन में समाधान अनिवार्य।','They must resolve it within 14 days.'],pk:'insurer'},
+ bima:{w:W.d14,h:['बीमा भरोसा (IRDAI) · 155255','Bima Bharosa (IRDAI) · 155255'],p:['सभी बीमा कंपनियों के लिए।','For all insurers.'],l:['bima'],tel:'155255',pk:'bima'},
+ epf:{w:W.today,h:['EPFiGMS','EPFiGMS'],p:['UAN से शिकायत और स्थिति।','Complain and track with your UAN.'],l:['epf'],pk:'epf'},
+ uidai:{w:W.today,h:['आधार · 1947','Aadhaar · 1947'],p:['EID / URN / SRN साथ रखें।','Keep your EID / URN / SRN ready.'],l:['uidai'],tel:'1947',pk:'uidai'},
+ ayush:{w:W.today,h:['आयुष्मान भारत · 14555','Ayushman Bharat · 14555'],p:['अस्पताल कैशलेस इलाज से मना करे या पैसे माँगे।','If a hospital refuses cashless care or asks for money.'],tel:'14555',pk:'ayush'},
+ elder:{w:W.today,h:['एल्डरलाइन · 14567','Elderline · 14567'],p:['जानकारी, मार्गदर्शन, दुर्व्यवहार में मदद।','Information, guidance, help with abuse.'],tel:'14567',pk:'elder'},
+ cvc:{w:W.today,h:['CVC पोर्टल — केंद्र, सरकारी बैंक, PSU','CVC portal — central govt, public banks, PSUs'],p:['राज्य कर्मचारियों के लिए राज्य का सतर्कता विभाग या पोर्टल।','For state staff, use state vigilance or the state portal.'],l:['cvc'],pk:'cvc'}
+};
+const CATS=[
+ ['road',['सड़क','Roads'],1],['power',['बिजली','Electricity'],1],['water',['पानी','Water'],1],['civic',['सफ़ाई, नाली, लाइट','Sanitation & lights'],1],['stalled',['रुका सरकारी काम','Stalled public work'],1],
+ ['scheme',['योजना, पेंशन, प्रमाणपत्र','Schemes & certificates'],1],['ration',['राशन','Ration'],1],['health',['अस्पताल, आयुष्मान','Hospital & Ayushman'],1],['police',['पुलिस','Police'],1],
+ ['corruption',['रिश्वत, भ्रष्टाचार','Bribery & corruption'],2],['cyber',['ऑनलाइन ठगी','Online fraud'],2],['phone',['मोबाइल, फ़र्ज़ी कॉल','Phone & fraud calls'],2],['bank',['बैंक, UPI','Bank & UPI'],2],['insurance',['बीमा','Insurance'],2],['pf',['PF, EPFO','PF & EPFO'],2],
+ ['aadhaar',['आधार','Aadhaar'],2],['train',['रेल','Railways'],2],['consumer',['दुकान, कंपनी','Shop or company'],2],['senior',['वरिष्ठ नागरिक','Senior citizens'],2],['other',['कुछ और','Something else'],2]];
+const CNOUN={road:['सड़क की ख़राब हालत','the condition of the road'],power:['बिजली आपूर्ति','electricity supply'],water:['पेयजल आपूर्ति','drinking water supply'],civic:['सफ़ाई, नाली और स्ट्रीट लाइट','sanitation, drains and streetlights'],stalled:['रुके हुए सरकारी काम','a stalled public work'],
+ scheme:['सरकारी योजना / सेवा','a government scheme or service'],ration:['राशन वितरण','ration distribution'],health:['अस्पताल / स्वास्थ्य सेवा','a hospital or health service'],police:['पुलिस कार्रवाई','police action'],corruption:['रिश्वत / भ्रष्टाचार','bribery or corruption'],
+ cyber:['ऑनलाइन ठगी','an online fraud'],phone:['मोबाइल फ़ोन / फ़र्ज़ी कॉल','a mobile phone or fraud calls'],bank:['बैंक सेवा','a banking service'],insurance:['बीमा क्लेम / सेवा','an insurance claim or service'],pf:['PF / पेंशन (EPFO)','PF or pension (EPFO)'],
+ aadhaar:['आधार सेवा','an Aadhaar service'],train:['रेल सेवा','railway service'],consumer:['उपभोक्ता शिकायत','a consumer grievance'],senior:['वरिष्ठ नागरिक की सहायता','assistance for a senior citizen'],other:['एक समस्या','a problem']};
+const cnoun=(c,i)=>(CNOUN[c]||CNOUN.other)[i];
+const RS=[
+ {k:'nh',c:'#f2c200',s:['NH','NH'],d:['पीला: राष्ट्रीय राजमार्ग — केंद्र (NHAI)।','Yellow: National Highway — central (NHAI).']},
+ {k:'sh',c:'#1e8a4c',s:['SH','SH'],d:['हरा: राज्य राजमार्ग — राज्य सरकार।','Green: State Highway — state government.']},
+ {k:'city',c:'#1d1d1f',s:['शहर / ज़िला','City / district'],d:['काला / नीला: शहर या ज़िले की सड़क।','Black or blue: city or district road.']},
+ {k:'village',c:'#f07c1e',s:['गाँव','Village'],d:['नारंगी: गाँव की सड़क, प्रायः PMGSY।','Orange: village road, often PMGSY.']},
+ {k:'unknown',c:'#9aa0a6',s:['पता नहीं','Not sure'],d:['पता नहीं? कोई बात नहीं — राज्य पोर्टल सही विभाग तक भेजता है।','Not sure? Fine — the state portal routes it.']}];
+const SUBQ=['सड़क किनारे के माइलस्टोन का रंग?','Colour of the roadside milestone?'];
+const KEEP=[['तारीख़ व स्थान वाली फ़ोटो','Dated photos of the spot'],['सटीक स्थान और पास का पहचान-चिह्न','Exact location and a landmark'],['पुरानी शिकायतों की संख्या','Earlier complaint numbers'],['हर पंजीकरण संख्या ट्रैकर में','Every registration number, in the Tracker']];
+const KEEPX={
+ cyber:[['ट्रांज़ैक्शन ID, समय, राशि, स्क्रीनशॉट','Transaction ID, time, amount, screenshots']],
+ phone:[['IMEI नंबर (डिब्बे या बिल पर)','IMEI number (on the box or bill)']],
+ bank:[['ट्रांज़ैक्शन की तारीख़, बैंक की शिकायत संख्या','Transaction date, the bank’s complaint number']],
+ insurance:[['पॉलिसी और क्लेम संख्या','Policy and claim numbers']],
+ pf:[['UAN और क्लेम संख्या','UAN and claim number']],
+ aadhaar:[['EID / URN / SRN','EID / URN / SRN']],
+ power:[['उपभोक्ता संख्या (बिल पर)','Consumer number (on the bill)']],
+ health:[['आयुष्मान कार्ड, अस्पताल, भर्ती की तारीख़','Ayushman card, hospital, admission date']],
+ train:[['PNR, ट्रेन, कोच, सीट','PNR, train, coach, seat']]};
+const CPG={s:['शिकायत पोर्टल और कार्यालय','Grievance portals and offices'],d:['विभाग और सेवाएँ','Departments and services'],m:['पैसा और उपभोक्ता','Money and consumer'],o:['अन्य','Other']};
+const CP={
+ state:[['राज्य का शिकायत पोर्टल / CM हेल्पलाइन','State grievance portal / CM helpline'],30,1,'s'],cpgrams:[['CPGRAMS','CPGRAMS'],21,0,'s'],
+ sahyog:[['सहयोग पोर्टल / 1100 (बिहार)','Sahyog portal / 1100 (Bihar)'],30,0,'s'],lok:[['लोक शिकायत (बिहार) — 60 कार्य दिवस','Lok Shikayat (Bihar) — 60 working days'],84,0,'s'],
+ jansunwai:[['जनसुनवाई / 1076 (उत्तर प्रदेश)','Jansunwai / 1076 (Uttar Pradesh)'],30,1,'s'],office:[['कार्यालय में लिखित आवेदन','Written application at an office'],30,1,'s'],cvc:[['CVC पोर्टल','CVC portal'],30,1,'s'],
+ rwd:[['हमारा बिहार हमारी सड़क ऐप','Hamara Bihar Hamari Sadak app'],30,1,'d'],merisadak:[['मेरी सड़क ऐप (PMGSY)','Meri Sadak app (PMGSY)'],30,1,'d'],nhai:[['राजमार्गयात्रा / 1033','Rajmargyatra / 1033'],15,1,'d'],
+ power:[['बिजली 1912 / कंपनी पोर्टल','Electricity 1912 / company portal'],7,1,'d'],phed:[['PHED शिकायत पोर्टल (बिहार)','PHED grievance portal (Bihar)'],15,1,'d'],rail:[['RailMadad / 139','RailMadad / 139'],7,1,'d'],
+ ayush:[['आयुष्मान भारत 14555','Ayushman Bharat 14555'],15,1,'d'],uidai:[['आधार 1947 / myAadhaar','Aadhaar 1947 / myAadhaar'],30,1,'d'],epf:[['EPFiGMS (PF)','EPFiGMS (PF)'],30,1,'d'],elder:[['एल्डरलाइन 14567','Elderline 14567'],15,1,'d'],
+ ncrp:[['साइबर क्राइम 1930 / पोर्टल','Cybercrime 1930 / portal'],30,1,'m'],bank:[['बैंक में शिकायत','Complaint to the bank'],30,0,'m'],rbi:[['RBI CMS','RBI CMS'],30,1,'m'],
+ insurer:[['बीमा कंपनी','Insurance company'],14,0,'m'],bima:[['बीमा भरोसा (IRDAI)','Bima Bharosa (IRDAI)'],30,1,'m'],nch:[['उपभोक्ता हेल्पलाइन 1915','Consumer helpline 1915'],30,1,'m'],
+ other:[['कुछ और','Other'],30,1,'o']
+};
+/* every state and UT; p = official grievance portal where one was verified, otherwise CPGRAMS is offered */
+const SG=[
+ ['ap',['आंध्र प्रदेश','Andhra Pradesh'],{n:['PGRS / मीकोसम','PGRS / Meekosam'],u:'https://meekosam.ap.gov.in/',tel:'1100'}],
+ ['ar',['अरुणाचल प्रदेश','Arunachal Pradesh'],null],
+ ['as',['असम','Assam'],null],
+ ['br',['बिहार','Bihar'],{n:['सहयोग पोर्टल','Sahyog portal'],u:'https://sahyog.bihar.gov.in/',tel:'1100',pk:'sahyog'}],
+ ['cg',['छत्तीसगढ़','Chhattisgarh'],{n:['जन शिकायत','Jan Shikayat'],u:'https://janshikayat.cg.nic.in/'}],
+ ['ga',['गोवा','Goa'],{n:['CM हेल्पलाइन','CM Helpline'],u:'https://cmhelpline.dpg.goa.gov.in/',tel:'1905'}],
+ ['gj',['गुजरात','Gujarat'],{n:['स्वागत (SWAGAT)','SWAGAT'],u:'https://swagat.gujarat.gov.in/'}],
+ ['hr',['हरियाणा','Haryana'],{n:['CM विंडो','CM Window'],u:'https://cmharyanacell.nic.in/'}],
+ ['hp',['हिमाचल प्रदेश','Himachal Pradesh'],{n:['मुख्यमंत्री सेवा संकल्प','Mukhya Mantri Seva Sankalp'],u:'https://cmsankalp.hp.gov.in/',tel:'1100'}],
+ ['jh',['झारखंड','Jharkhand'],{n:['मुख्यमंत्री जनसंवाद','CM Jan Samvad'],u:'https://cmjansamvad.jharkhand.gov.in/',tel:'181'}],
+ ['ka',['कर्नाटक','Karnataka'],{n:['जनस्पंदन (IPGRS)','Janaspandana (IPGRS)'],u:'https://ipgrs.karnataka.gov.in/',tel:'1902'}],
+ ['kl',['केरल','Kerala'],{n:['मुख्यमंत्री शिकायत निवारण प्रकोष्ठ','CM’s Public Grievance Redressal Cell'],u:'https://cmo.kerala.gov.in/',tel:'1076'}],
+ ['mp',['मध्य प्रदेश','Madhya Pradesh'],{n:['CM हेल्पलाइन','CM Helpline'],u:'https://cmhelpline.mp.gov.in/',tel:'181'}],
+ ['mh',['महाराष्ट्र','Maharashtra'],{n:['आपले सरकार','Aaple Sarkar'],u:'https://grievances.maharashtra.gov.in/'}],
+ ['mn',['मणिपुर','Manipur'],null],
+ ['ml',['मेघालय','Meghalaya'],null],
+ ['mz',['मिज़ोरम','Mizoram'],null],
+ ['nl',['नागालैंड','Nagaland'],null],
+ ['od',['ओडिशा','Odisha'],{n:['ई-अभियोग (CM शिकायत प्रकोष्ठ)','e-Abhijoga (CM Grievance Cell)'],u:'https://cmgcodisha.gov.in/'}],
+ ['pb',['पंजाब','Punjab'],{n:['कनेक्ट पंजाब (PGRS)','Connect Punjab (PGRS)'],u:'https://connect.punjab.gov.in/',tel:'1100'}],
+ ['rj',['राजस्थान','Rajasthan'],{n:['राजस्थान संपर्क','Rajasthan Sampark'],u:'https://sampark.rajasthan.gov.in/',tel:'181'}],
+ ['sk',['सिक्किम','Sikkim'],null],
+ ['tn',['तमिलनाडु','Tamil Nadu'],{n:['मुदलवरिन मुगवरि (CM हेल्पलाइन)','Mudhalvarin Mugavari (CM Helpline)'],u:'https://cmhelpline.tnega.org/',tel:'1100'}],
+ ['tg',['तेलंगाना','Telangana'],{n:['प्रजावाणी (हर सोमवार)','Prajavani (every Monday)'],u:null}],
+ ['tr',['त्रिपुरा','Tripura'],null],
+ ['up',['उत्तर प्रदेश','Uttar Pradesh'],{n:['जनसुनवाई (IGRS)','Jansunwai (IGRS)'],u:'https://jansunwai.up.nic.in/',tel:'1076',pk:'jansunwai'}],
+ ['uk',['उत्तराखंड','Uttarakhand'],{n:['CM हेल्पलाइन','CM Helpline'],u:'https://cmhelpline.uk.gov.in/',tel:'1905'}],
+ ['wb',['पश्चिम बंगाल','West Bengal'],{n:['मुख्यमंत्री शिकायत प्रकोष्ठ','CM’s Grievance Cell'],u:'https://cmo.wb.gov.in/',tel:'9137091370'}],
+ ['an',['अंडमान और निकोबार द्वीपसमूह','Andaman and Nicobar Islands'],null],
+ ['ch',['चंडीगढ़','Chandigarh'],null],
+ ['dn',['दादरा-नगर हवेली और दमन-दीव','Dadra and Nagar Haveli and Daman and Diu'],null],
+ ['dl',['दिल्ली','Delhi'],{n:['CM जनसुनवाई','CM Jan Sunwai'],u:'https://cmjansunwai.delhi.gov.in/',tel:'1902'}],
+ ['jk',['जम्मू और कश्मीर','Jammu and Kashmir'],{n:['जेके समाधान','JK Samadhan'],u:'https://samadhan.jk.gov.in/'}],
+ ['la',['लद्दाख','Ladakh'],null],
+ ['ld',['लक्षद्वीप','Lakshadweep'],null],
+ ['py',['पुदुचेरी','Puducherry'],null]];
+const SGM=Object.fromEntries(SG.map(([c,n,p])=>[c,{c,n,p}]));
+const ST_OLD={bihar:'br',other:'',xx:''};
+function stFromText(v){
+  const s=String(v||'').trim().toLowerCase();if(!s)return'';
+  for(const[c,n]of SG)if(n[1].toLowerCase()===s||n[0]===s)return c;
+  for(const[c,n]of SG){const e=n[1].toLowerCase();if(s.length>3&&(s.includes(e)||e.startsWith(s)))return c}
+  return'';
+}
+function normSt(v){const s=String(v||'').trim();if(SGM[s])return s;if(s in ST_OLD)return ST_OLD[s];return stFromText(s)}
+const stName=(c,hi)=>{const g=SGM[c];return g?g.n[hi?0:1]:''};
+const stSorted=()=>SG.slice().sort((a,b)=>tx(a[1]).localeCompare(tx(b[1]),L==='hi'?'hi':'en'));
+const RTIP={
+ up:['https://rtionline.up.gov.in/',['उत्तर प्रदेश सरकार के विभागों के लिए। ₹10 के साथ छोटा प्रोसेसिंग शुल्क लग सकता है।','For UP government departments. A small processing charge may apply on top of ₹10.']],
+ dl:['https://rtionline.delhi.gov.in/',['केवल दिल्ली सरकार के विभागों के लिए।','Only for Delhi government departments.']],
+ mh:['https://rtionline.maharashtra.gov.in/',['मंत्रालय के विभाग ऑनलाइन; कई क्षेत्रीय कार्यालयों के लिए अभी डाक ही।','Mantralaya departments online; many field offices still need post.']],
+ ka:['https://rtionline.karnataka.gov.in/',['कर्नाटक सरकार के विभाग; बेंगलुरु वन / कर्नाटक वन केंद्रों से भी।','Karnataka government departments; also through Bengaluru One / Karnataka One centres.']],
+ tn:['https://rtionline.tn.gov.in/',['तमिलनाडु सरकार के विभागों के लिए।','For Tamil Nadu government departments.']],
+ br:['https://jaankari.bihar.gov.in/',['जानकारी पोर्टल उपलब्ध है, पर कई कार्यालय अभी ऑनलाइन नहीं जुड़े — डाक सबसे भरोसेमंद रास्ता है।','The Jaankari portal exists, but many offices are not on it yet — post is the surest route.']],
+ ga:['https://rtionline.goa.gov.in/',['गोवा सरकार के विभागों के लिए।','For Goa government departments.']],
+ la:['https://rtionline.ladakh.gov.in/',['लद्दाख UT के विभागों के लिए।','For Ladakh UT departments.']]};
+const rtiOf=c=>RTIP[c]||['https://rti.dopt.gov.in/rtistatelink.html',['DoPT की सूची में अपने राज्य की RTI वेबसाइट देखें; ऑनलाइन सुविधा न हो तो “डाक से” चुनें।','Find your state’s RTI website on DoPT’s list; if there is no online facility, choose “By post”.']];
+const LOOK=[
+ [['वोटर ID से अपना विधानसभा और लोकसभा क्षेत्र देखें।','Find your assembly and Lok Sabha seats with your voter ID.'],['eci']],
+ [['सांसद: लोकसभा साइट पर प्रोफ़ाइल में ईमेल और फ़ोन।','MP: email and phone on the Lok Sabha profile.'],['ls']],
+ [['विधायक: राज्य विधानसभा की साइट (iGOD → Legislature)।','MLA: your state assembly’s site (iGOD → Legislature).'],['igod','prs']],
+ [['DM, SDM, BDO: ज़िले की साइट पर “Who’s Who”।','DM, SDM, BDO: “Who’s Who” on the district site.'],['igod']],
+ [['सरपंच / मुखिया: ई-ग्रामस्वराज → Panchayat Profile।','Sarpanch or mukhiya: eGramSwaraj → Panchayat Profile.'],['egs']],
+ [['पार्षद: नगर निगम / नगर पालिका की साइट।','Councillor: your municipality’s website.'],[]]];
+const RK=[
+ ['mla',['विधायक','MLA'],['विधायक','Member of Legislative Assembly']],
+ ['mp',['सांसद','MP'],['सांसद','Member of Parliament']],
+ ['dm',['ज़िलाधिकारी / कलेक्टर','District Magistrate / Collector'],['ज़िलाधिकारी','District Magistrate']],
+ ['sdm',['उप-ज़िलाधिकारी (SDM)','Sub-Divisional Magistrate (SDM)'],['उप-ज़िलाधिकारी','Sub-Divisional Magistrate']],
+ ['bdo',['खंड विकास अधिकारी (BDO)','Block Development Officer (BDO)'],['खंड विकास अधिकारी','Block Development Officer']],
+ ['local',['सरपंच / मुखिया / पार्षद','Sarpanch / Mukhiya / Councillor'],['सरपंच / मुखिया / पार्षद','Sarpanch / Mukhiya / Councillor']]];
+const ELECTED=['mla','mp','local'];
+const HL=[
+ {g:['आपात स्थिति','Emergency'],it:[
+  {n:['आपात सेवा — पुलिस, एम्बुलेंस, अग्निशमन','Emergency — police, ambulance, fire'],d:['किसी भी आपात स्थिति में, 24 घंटे।','Any emergency, 24 hours.'],tel:['112'],k:'police emergency ambulance fire पुलिस आपात'}]},
+ {g:['सरकार से शिकायत','Complaints to government'],it:[
+  {n:['CPGRAMS','CPGRAMS'],d:['केंद्र के सभी मंत्रालय और सभी राज्य सरकारें; 21 दिन में निपटारा अपेक्षित।','All central ministries and every state government; disposal expected within 21 days.'],u:'https://pgportal.gov.in/',k:'grievance complaint pgportal शिकायत'},
+  {n:['CVC — भ्रष्टाचार (केंद्र सरकार, सरकारी बैंक, PSU)','CVC — corruption (central government, public sector banks, PSUs)'],d:['राज्य सरकार के कर्मचारियों की शिकायत यहाँ नहीं — राज्य का सतर्कता विभाग।','Not for state government staff — use the state vigilance department.'],u:'https://portal.cvc.gov.in/',k:'bribe corruption vigilance रिश्वत भ्रष्टाचार'}]},
+ {g:['साइबर और मोबाइल','Cyber and mobile'],it:[
+  {n:['साइबर ठगी हेल्पलाइन','Cyber fraud helpline'],d:['पैसा कटा हो तो तुरंत कॉल करें, फिर 24 घंटे में पोर्टल पर शिकायत पूरी करें।','If money is lost, call at once, then complete the complaint on the portal within 24 hours.'],tel:['1930'],u:'https://cybercrime.gov.in/',k:'cyber fraud upi scam online ठगी साइबर'},
+  {n:['चक्षु — फ़र्ज़ी कॉल, SMS, WhatsApp','Chakshu — fraud calls, SMS, WhatsApp'],d:['पिछले 30 दिनों के संदिग्ध संदेश; पैसे की ठगी के लिए नहीं।','Suspicious messages from the last 30 days; not for money already lost.'],u:'https://sancharsaathi.gov.in/sfc/',k:'spam call sms whatsapp फ़र्ज़ी कॉल'},
+  {n:['संचार साथी — खोया / चोरी फ़ोन','Sanchar Saathi — lost or stolen phone'],d:['फ़ोन ब्लॉक करें; अपने नाम पर चल रहे मोबाइल कनेक्शन देखें।','Block the phone; check the mobile connections in your name.'],u:'https://www.sancharsaathi.gov.in/',k:'mobile phone lost stolen ceir imei sim मोबाइल चोरी'}]},
+ {g:['बैंक, बीमा और PF','Banking, insurance and PF'],it:[
+  {n:['RBI लोकपाल (CMS)','RBI Ombudsman (CMS)'],d:['पहले बैंक को लिखें; 30 दिन में हल न हो या उत्तर संतोषजनक न हो तो।','Complain to the bank first; use this if it is unresolved in 30 days or the reply is unsatisfactory.'],u:'https://cms.rbi.org.in/',k:'bank upi atm loan rbi बैंक'},
+  {n:['बीमा भरोसा (IRDAI)','Bima Bharosa (IRDAI)'],d:['पहले बीमा कंपनी को; उसे 14 दिन में समाधान देना होता है।','Complain to the insurer first; it must resolve within 14 days.'],tel:['155255','1800 4254 732'],u:'https://bimabharosa.irdai.gov.in/',k:'insurance claim policy बीमा'},
+  {n:['EPFiGMS — PF और EPS पेंशन','EPFiGMS — PF and EPS pension'],d:['UAN से शिकायत; स्थिति और रिमाइंडर भी यहीं।','Complain with your UAN; status and reminders here too.'],u:'https://epfigms.gov.in/',k:'pf epfo provident uan pension पेंशन'}]},
+ {g:['सेवाएँ','Services'],it:[
+  {n:['बिजली शिकायत','Electricity complaints'],d:['अधिकांश राज्यों में; उपभोक्ता संख्या साथ रखें।','In most states; keep your consumer number ready.'],tel:['1912'],k:'power electricity light बिजली'},
+  {n:['RailMadad — रेल','RailMadad — Railways'],d:['ट्रेन या स्टेशन की हर शिकायत।','Any train or station complaint.'],tel:['139'],u:'https://railmadad.indianrailways.gov.in/',k:'train railway station रेल ट्रेन'},
+  {n:['राष्ट्रीय राजमार्ग (NHAI) — राजमार्गयात्रा','National Highways (NHAI) — Rajmargyatra'],d:['हाईवे पर गड्ढे, टोल या सुविधाएँ; 24 घंटे।','Potholes, tolls or facilities on a National Highway; 24 hours.'],tel:['1033'],u:'https://play.google.com/store/search?q=Rajmargyatra&c=apps',ul:'Play Store',k:'highway nh toll road हाईवे सड़क'},
+  {n:['मेरी सड़क (PMGSY)','Meri Sadak (PMGSY)'],d:['गाँव की सड़कों की शिकायत फ़ोटो के साथ।','Village road complaints with photos.'],u:'https://play.google.com/store/apps/details?id=com.cdac.pmgsy.citizen',ul:'Play Store',k:'village road pmgsy गाँव सड़क'},
+  {n:['राष्ट्रीय उपभोक्ता हेल्पलाइन','National Consumer Helpline'],d:['दुकान या कंपनी से शिकायत; WhatsApp 8800001915।','Complaints against a shop or company; WhatsApp 8800001915.'],tel:['1915'],u:'https://consumerhelpline.gov.in/',k:'consumer shop company उपभोक्ता दुकान'},
+  {n:['आधार (UIDAI)','Aadhaar (UIDAI)'],d:['सोमवार–शनिवार सुबह 7 से रात 11, रविवार सुबह 8 से शाम 5।','Monday–Saturday 7 am–11 pm, Sunday 8 am–5 pm.'],tel:['1947'],u:['https://myaadhaar.uidai.gov.in/grievance-feedback/hi_IN','https://myaadhaar.uidai.gov.in/grievance-feedback/en_IN'],k:'aadhaar uidai आधार'},
+  {n:['आयुष्मान भारत (PM-JAY)','Ayushman Bharat (PM-JAY)'],d:['सूचीबद्ध अस्पताल कैशलेस इलाज से मना करे या पैसे माँगे।','If an empanelled hospital refuses cashless treatment or asks for money.'],tel:['14555'],k:'hospital health ayushman अस्पताल इलाज'},
+  {n:['एल्डरलाइन — वरिष्ठ नागरिक','Elderline — senior citizens'],d:['जानकारी, मार्गदर्शन, दुर्व्यवहार में मदद; सुबह 8 से रात 8।','Information, guidance, help in cases of abuse; 8 am to 8 pm.'],tel:['14567'],k:'senior elder old वरिष्ठ बुज़ुर्ग'}]},
+ {g:['सूचना का अधिकार (RTI)','Right to Information (RTI)'],it:[
+  {n:['RTI ऑनलाइन — केंद्र सरकार','RTI Online — central government'],d:['केंद्रीय मंत्रालय और विभाग; ₹10 शुल्क, पहली अपील भी यहीं।','Central ministries and departments; ₹10 fee, first appeals here too.'],u:'https://rtionline.gov.in/',k:'rti सूचना'},
+  {n:['राज्यों की RTI वेबसाइटें','State RTI websites'],d:['DoPT की सूची; ऑनलाइन सुविधा न हो तो डाक से आवेदन।','DoPT’s list; apply by post where there is no online facility.'],u:'https://rti.dopt.gov.in/rtistatelink.html',ul:'rti.dopt.gov.in',k:'rti state सूचना'}]},
+ {g:['प्रतिनिधि और कार्यालय खोजें','Find representatives and offices'],it:[
+  {n:['मतदाता खोज (चुनाव आयोग)','Electoral search (ECI)'],d:['वोटर ID से विधानसभा और लोकसभा क्षेत्र।','Your assembly and Lok Sabha constituency from your voter ID.'],u:'https://electoralsearch.eci.gov.in/',k:'voter mla mp constituency वोटर विधायक'},
+  {n:['लोकसभा सदस्य','Lok Sabha members'],d:['सांसद का ईमेल, फ़ोन और पता।','MPs’ email, phone and address.'],u:'https://sansad.in/ls',k:'mp sansad सांसद'},
+  {n:['सरकारी वेबसाइट निर्देशिका (iGOD)','Government website directory (iGOD)'],d:['विधानसभाओं, ज़िलों और विभागों की आधिकारिक वेबसाइटें।','Official websites of assemblies, districts and departments.'],u:'https://igod.gov.in/',k:'district dm collector mla assembly ज़िला विधानसभा'},
+  {n:['ई-ग्रामस्वराज','eGramSwaraj'],d:['पंचायत प्रोफ़ाइल: सरपंच / मुखिया, वार्ड सदस्य, विकास योजना और ख़र्च।','Panchayat profile: sarpanch or mukhiya, ward members, development plan and spending.'],u:'https://egramswaraj.gov.in/',k:'panchayat sarpanch mukhiya पंचायत सरपंच मुखिया'}]}];
+
+/* RTI data */
+const CA=['Ministry of External Affairs (Passport)','Employees Provident Fund Organisation','Income Tax Department (CBDT)','Central Board of Indirect Taxes and Customs (GST)','Ministry of Railways','Department of Posts','Department of Telecommunications','Unique Identification Authority of India (UIDAI)','Central Board of Secondary Education (CBSE)','Union Public Service Commission (UPSC)','Staff Selection Commission (SSC)','Reserve Bank of India','State Bank of India','Life Insurance Corporation of India','National Highways Authority of India (NHAI)'];
+const SA=['Public Works Department (PWD)','Rural Development Department','Rural Works / Rural Engineering Department','Public Health Engineering Department (PHED)','Urban Development Department','Municipal Corporation / Municipal Council','Gram Panchayat','Block Development Office (BDO)','Office of the District Magistrate / Collector','Police Department (Office of the Superintendent of Police)','Electricity distribution company','Revenue Department','Food and Civil Supplies Department','Health Department','School Education Department','Transport Department (RTO)'];
+const T={
+ stuck:{n:['अटका आवेदन / शिकायत','Stuck application'],l:null,a:'',t:['जिस कार्यालय में आवेदन दिया था, वही लोक प्राधिकरण है।','The office where you applied is the public authority.'],
+  en:['Please provide the daily progress report on my application/complaint No. ____ dated ____, that is, the dates on which it was received and forwarded, and the name and designation of each officer who handled it.','Please provide certified copies of the file notings and correspondence on this application.','Please provide the name and designation of the officer responsible for deciding this application, and the time limit for deciding it as per the citizen charter or any rule or circular, with a copy of the same.','Please provide the present status of this application and the reasons for delay recorded in the file, if any.'],
+  hi:['मेरे आवेदन/शिकायत संख्या ____ दिनांक ____ की दैनिक प्रगति रिपोर्ट दें, अर्थात यह किस तारीख़ को किस अधिकारी के पास पहुँचा और आगे भेजा गया, तथा उन अधिकारियों के नाम व पद।','इस आवेदन से संबंधित फ़ाइल नोटिंग और पत्राचार की प्रमाणित प्रतियाँ दें।','इस आवेदन पर निर्णय लेने वाले अधिकारी का नाम व पद, और सिटीज़न चार्टर या किसी नियम/परिपत्र में तय समय-सीमा, उसकी प्रति सहित, दें।','इस आवेदन की वर्तमान स्थिति और देरी के कारण, जो फ़ाइल में दर्ज हों, बताएँ।']},
+ project:{n:['रुका सरकारी काम','Stalled public work'],l:'state',a:'',t:['जो विभाग या एजेंसी काम करा रही है, वही लोक प्राधिकरण है — शिलापट्ट या बोर्ड पर उसका नाम लिखा होता है।','The department or agency executing the work is the public authority — its name is usually on the plaque or board.'],
+  en:['Please provide copies of the sanction order, approved estimate and work order for the ____ project at ____, including the sanctioned amount and the executing agency or contractor.','Please provide the total amount released and spent on this project so far, with the dates of payment.','Please provide the scheduled completion date as per the work order and the present physical status of the work.','Please provide copies of the inspection reports for this work and the reasons for stopping or delaying it recorded in the file, if any.','Please provide details of the arrangement for maintenance and security of the site, with a copy of the maintenance contract, if any.'],
+  hi:['____ में ____ परियोजना के स्वीकृति आदेश, स्वीकृत एस्टीमेट और कार्य आदेश की प्रतियाँ दें, जिसमें स्वीकृत राशि और कार्य करने वाली एजेंसी या ठेकेदार का नाम हो।','इस परियोजना पर अब तक जारी और ख़र्च की गई कुल राशि, भुगतान की तारीख़ों सहित, बताएँ।','कार्य आदेश के अनुसार काम पूरा होने की तय तारीख़ और काम की वर्तमान भौतिक स्थिति बताएँ।','इस काम की निरीक्षण रिपोर्टों की प्रतियाँ दें, और काम रुकने या देर होने के कारण, जो फ़ाइल में दर्ज हों, बताएँ।','परिसर के रख-रखाव और सुरक्षा की व्यवस्था का विवरण, रख-रखाव अनुबंध की प्रति सहित (यदि हो), दें।']},
+ road:{n:['सड़क / नगर निकाय का काम','Road or civic work'],l:'state',a:'',t:['गाँव की सड़क = ग्रामीण विकास / ग्रामीण कार्य विभाग; बड़ी सड़क = लोक निर्माण विभाग (PWD); शहर = नगर निकाय।','Village road = Rural Development / Rural Works Department; major road = Public Works Department (PWD); town = municipal body.'],
+  en:['Please provide copies of the sanction order, estimate and work order for the road or drain work at ____ done during ____.','Please provide the name of the contractor, the contract amount, and the start and completion dates as per the work order.','Please provide copies of the measurement book entries and the completion certificate for this work.','Please provide details of payments made to the contractor for this work, with dates, and the defect liability or maintenance period.','Please allow me to inspect the site and the records of this work under Section 2(j)(i).'],
+  hi:['____ में ____ के दौरान हुए सड़क/नाली कार्य के स्वीकृति आदेश, एस्टीमेट और वर्क ऑर्डर की प्रतियाँ दें।','ठेकेदार का नाम, अनुबंध राशि, और वर्क ऑर्डर के अनुसार काम शुरू व पूरा होने की तारीख़ें बताएँ।','इस कार्य की मेज़रमेंट बुक की प्रविष्टियों और कार्य-पूर्णता प्रमाणपत्र की प्रतियाँ दें।','इस कार्य के लिए ठेकेदार को किए गए भुगतानों का विवरण तारीख़ों सहित, और रख-रखाव की अवधि बताएँ।','धारा 2(j)(i) के तहत मुझे इस कार्य के स्थल और अभिलेखों का निरीक्षण करने दें।']},
+ passport:{n:['पासपोर्ट','Passport'],l:'central',a:'Ministry of External Affairs (Regional Passport Office, ____)',t:['पासपोर्ट = केंद्र सरकार (विदेश मंत्रालय)।','Passport = central government (Ministry of External Affairs).'],
+  en:['Please provide the current status of my passport application, File No. ____, submitted on ____ at Passport Seva Kendra ____, with the date on which it reached each stage.','Please provide the date on which the police verification report for this application was received by your office.','Please provide the name and designation of the officer with whom my file is pending, and the reasons for pendency recorded in the file, if any.','Please provide a copy of the rules or guidelines that fix the time limit for issuing a passport after police verification.'],
+  hi:['मेरे पासपोर्ट आवेदन, फ़ाइल संख्या ____, जो ____ को पासपोर्ट सेवा केंद्र ____ में जमा हुआ, की वर्तमान स्थिति और हर चरण पर पहुँचने की तारीख़ बताएँ।','इस आवेदन की पुलिस सत्यापन रिपोर्ट आपके कार्यालय को किस तारीख़ को मिली, बताएँ।','जिस अधिकारी के पास मेरी फ़ाइल लंबित है उनका नाम व पद, और फ़ाइल में दर्ज लंबित रहने के कारण, यदि कोई हों, बताएँ।','पुलिस सत्यापन के बाद पासपोर्ट जारी करने की समय-सीमा तय करने वाले नियमों/दिशानिर्देशों की प्रति दें।']},
+ pf:{n:['PF / पेंशन','PF / pension'],l:'central',a:'Employees Provident Fund Organisation (Regional Office ____)',t:['PF = केंद्र सरकार (EPFO)। रीजनल ऑफ़िस का नाम भरें।','PF = central government (EPFO). Fill in the regional office.'],
+  en:['Please provide the status of my claim No. ____ (UAN ____) submitted on ____, with the dates on which it was received, processed and moved to each stage.','If the claim was rejected or returned, please provide a copy of the rejection order or remarks.','Please provide the name and designation of the officer responsible for settling this claim.','Please provide the time limit for settling such claims as per the EPFO citizen charter.'],
+  hi:['मेरे क्लेम संख्या ____ (UAN ____), जो ____ को जमा हुआ, की स्थिति और हर चरण पर पहुँचने की तारीख़ें बताएँ।','यदि क्लेम अस्वीकार या वापस किया गया है, तो अस्वीकृति आदेश/टिप्पणी की प्रति दें।','इस क्लेम का निपटारा करने के लिए ज़िम्मेदार अधिकारी का नाम व पद बताएँ।','EPFO सिटीज़न चार्टर के अनुसार ऐसे क्लेम के निपटारे की समय-सीमा बताएँ।']},
+ exam:{n:['परीक्षा की उत्तर-पुस्तिका','Exam answer sheet'],l:null,a:'',t:['CBSE, UPSC, SSC = केंद्र; राज्य बोर्ड या राज्य विश्वविद्यालय = राज्य।','CBSE, UPSC, SSC = central; state board or state university = state.'],
+  en:['Please provide a certified copy of my evaluated answer sheet for ____ in the ____ examination held on ____, Roll No. ____.','Please provide the marks given to me for each question in the said answer sheet.','Please provide a copy of the model answers or marking scheme used for evaluation, if held in your records.'],
+  hi:['मेरी ____ परीक्षा (दिनांक ____, रोल नंबर ____) में ____ विषय की जाँची गई उत्तर-पुस्तिका की प्रमाणित प्रति दें।','उक्त उत्तर-पुस्तिका में हर प्रश्न पर मुझे दिए गए अंक बताएँ।','मूल्यांकन में उपयोग की गई मॉडल उत्तर/मार्किंग स्कीम की प्रति दें, यदि आपके रिकॉर्ड में हो।']},
+ police:{n:['पुलिस शिकायत','Police complaint'],l:'state',a:'Police Department (Office of the Superintendent of Police, ____)',t:['पुलिस = राज्य सरकार। जाँच चल रही हो तो कुछ सूचना धारा 8(1)(h) के तहत रोकी जा सकती है।','Police = state government. Some information can be withheld under Section 8(1)(h) while an investigation is on.'],
+  en:['Please provide the action taken report on my complaint dated ____ given at ____ police station (complaint/diary No. ____).','Please provide the name and designation of the officer to whom this complaint was assigned for enquiry.','Please provide the present status of the enquiry and a copy of the enquiry report, if it is complete.'],
+  hi:['मेरी शिकायत दिनांक ____, जो ____ थाने में दी गई (शिकायत/डायरी संख्या ____), पर की गई कार्यवाही की रिपोर्ट दें।','यह शिकायत जाँच के लिए जिस अधिकारी को सौंपी गई उनका नाम व पद बताएँ।','जाँच की वर्तमान स्थिति बताएँ, और जाँच पूरी हो गई हो तो जाँच रिपोर्ट की प्रति दें।']}
+};
+const GR={
+ noreply:{l:['30 दिन में उत्तर नहीं आया','No reply in 30 days'],en:'No information was given within 30 days as required by Section 7(1). Under Section 7(2) this is deemed refusal.',hi:'धारा 7(1) के अनुसार 30 दिन में सूचना नहीं दी गई; धारा 7(2) के तहत इसे इनकार माना जाता है।'},
+ partial:{l:['अधूरा या ग़लत उत्तर','Incomplete or wrong reply'],en:'The information given is incomplete or misleading. The points listed below have not been answered properly.',hi:'दी गई सूचना अधूरी या भ्रामक है; नीचे लिखे बिंदुओं का सही उत्तर नहीं मिला।'},
+ denied:{l:['धारा 8 का हवाला देकर मना किया','Refused citing Section 8'],en:'Information was refused under Section 8 without specific reasons, and without applying Section 8(2) (public interest) and Section 10 (severability).',hi:'धारा 8 के तहत बिना ठोस कारण बताए सूचना देने से इनकार किया गया; धारा 8(2) (लोकहित) और धारा 10 (अंश प्रकटीकरण) पर विचार नहीं हुआ।'},
+ fee:{l:['30 दिन के बाद अतिरिक्त शुल्क माँगा','Extra fee asked after 30 days'],en:'Additional fee was demanded after the 30-day time limit. Under Section 7(6) the information must now be given free of charge.',hi:'30 दिन की समय-सीमा के बाद अतिरिक्त शुल्क माँगा गया; धारा 7(6) के अनुसार अब सूचना निःशुल्क दी जानी चाहिए।'}
+};
+
+/* ---------- state ---------- */
+const CFIELDS=['vill','gp','block','dist','problem','since','impact','demand'];
+let CD={cat:'road',sub:'unknown',st:'',lang:L,vill:'',gp:'',block:'',dist:'',problem:'',since:'',impact:'',demand:'',sample:false};
+const mkSample=()=>({lang:L,level:'central',st:'',auth:'',pio:'',qs:T.stuck[L].slice(),cert:true,mail:true,insp:false,mode:'online',tab:L==='hi'?'letter':'box',tpl:'stuck',edited:false,sample:true});
+let S=mkSample();
+let ME={name:'',mob:'',addr:'',pin:'',mail:'',place:'',bpl:false,st:'',dist:'',block:'',gp:'',vill:'',ac:'',pc:''};
+let REPS={};for(const[k]of RK)REPS[k]={name:'',phone:'',email:'',office:''};
+let R=[],SM=null,DL=null,ctl=null,cctl=null,AP=null,openUpd='',VIEW='complain',KIND='cmp',HST='',HQ='',HOPEN=null;
+const LT={to:'mla',about:'draft',extra:''};
+const st={mode:C?'init':'local',col:null,dirty:new Set(),pending:[],delq:[],timer:0,touched:false,trkUsed:false};
+function fillFromMe(){for(const f of['vill','gp','block','dist'])if(!CD[f]&&ME[f])CD[f]=ME[f];if(!CD.st&&ME.st)CD.st=ME.st}
+
+/* ---------- text builders ---------- */
+function lint(q){
+  const s=q.toLowerCase(),o=[];
+  if(!q.trim())return tx(['प्रश्न ख़ाली है — लिखें या हटाएँ।','Empty question — write it or remove it.']);
+  if(/\bwhy\b|kyon|kyun|क्यों/.test(s))o.push(tx(['“क्यों” की जगह “फ़ाइल में दर्ज कारण” माँगें — PIO प्रायः “क्यों” को सूचना नहीं मानते।','Ask for “reasons recorded in the file” instead of “why” — PIOs often refuse “why” as not information.']));
+  if(/\bwill\b|\bby when\b|kab tak|कब तक/.test(s))o.push(tx(['भविष्य का आश्वासन RTI से नहीं मिलता — नियम या सिटीज़न चार्टर में “तय समय-सीमा” माँगें।','RTI can’t get a future promise — ask for the time limit fixed by rule or citizen charter.']));
+  if(/salary|property|assets|\bitr\b|income tax return|medical|aadhaar|वेतन|संपत्ति/.test(s)&&!/\bmy\b|\bmera\b|\bmeri\b|मेरा|मेरी|मेरे/.test(s))o.push(tx(['किसी अन्य व्यक्ति की निजी जानकारी? नवंबर 2025 से धारा 8(1)(j) के तहत ऐसी सूचना प्रायः नहीं दी जाती। अपनी जानकारी हो तो “मेरा / my” लिखें।','Someone else’s personal information? Since November 2025, Section 8(1)(j) usually exempts it. If it is your own, say “my”.']));
+  if(q.includes('____'))o.push(tx(['“____” वाली जगह भरें।','Fill in the “____” blanks.']));
+  else if(q.trim().length<25)o.push(tx(['थोड़ा स्पष्ट लिखें — संख्या, तारीख़, कार्यालय।','Be more specific — number, date, office.']));
+  return o.join(' ');
+}
+const MAP=[[/\r/g,''],[/[‘’'`´]/g,''],[/[“”"]/g,''],[/;/g,','],[/#/g,'No. '],[/₹\s?/g,'Rs. '],[/\+(?=\d)/g,''],[/\+/g,' and '],[/[–—]/g,'-'],[/…/g,'...'],[/[•·*]/g,'-'],[/[[{<]/g,'('],[/[\]}>]/g,')'],[/!/g,'.'],[/=/g,'-'],[/\t/g,' '],[/[|~^$]/g,'']];
+function portalClean(s){
+  let n=0,o=s;
+  for(const[re,rep]of MAP)o=o.replace(re,()=>{n++;return rep});
+  const nfd=o.normalize('NFD').replace(/[̀-ͯ]/g,'');if(nfd!==o){n++;o=nfd}
+  const hindi=/[ऀ-ॿ]/.test(o);
+  if(!hindi)o=o.replace(/[^\x00-\x7F]/g,()=>{n++;return''});
+  o=o.replace(/[ ]{2,}/g,' ');
+  return{text:o,changed:n,hindi};
+}
+const B='________';
+const addrLine=()=>[ME.addr.trim().replace(/\s*\n\s*/g,', '),ME.pin&&'PIN '+ME.pin].filter(Boolean).join(', ')||B+B;
+function boxText(q){
+  const Ls=['Please provide the following information under the Right to Information Act, 2005:',''];
+  q.forEach((x,i)=>Ls.push((i+1)+'. '+x));
+  Ls.push('','Please provide '+(S.cert?'certified copies of the documents':'the information')+' by post at my address'+(S.mail?' and also by email':'')+'.');
+  if(S.insp)Ls.push('I also request an opportunity to inspect the related records under Section 2(j)(i).');
+  Ls.push('If any part of this information is held by another public authority, please transfer it under Section 6(3).','I am a citizen of India.');
+  return Ls.join('\n');
+}
+const pioLines=()=>S.pio.trim()?S.pio.trim().split(/\s*\n\s*/):[];
+function letterEN(q){
+  const Ls=['To,','The Public Information Officer,',S.auth||B+B,...pioLines(),'','Subject: Application under Section 6(1) of the Right to Information Act, 2005','','Sir/Madam,','',
+   '1. Name of applicant: '+(ME.name||B+B),'2. Address: '+addrLine(),'3. Mobile / Email: '+(ME.mob||B)+' / '+(ME.mail||B),'4. Information sought:'];
+  q.forEach((x,i)=>Ls.push('   ('+(i+1)+') '+x));
+  Ls.push('5. Please provide '+(S.cert?'certified copies of the documents':'the information')+' by post at the above address'+(S.mail?' and also by email':'')+'.'+(S.insp?' I also request an opportunity to inspect the related records under Section 2(j)(i).':''),
+   '6. Fee: '+(ME.bpl?'I belong to the Below Poverty Line category. A copy of my BPL certificate is enclosed, so no fee is payable.':S.mode==='online'?'Rs. 10 paid online on the RTI portal.':'Rs. 10 paid by IPO/DD No. '+B+' dated '+B+', enclosed.'),
+   '7. If this information is held by another public authority, please transfer this application under Section 6(3) and inform me.','8. I am a citizen of India.','',
+   'Place: '+(ME.place||B),'Date: '+dmy(today()),'','Signature: '+B+B,'('+(ME.name||'Name')+')');
+  return Ls.join('\n');
+}
+function letterHI(q){
+  const Ls=['सेवा में,','लोक सूचना अधिकारी,',S.auth||B+B,...pioLines(),'','विषय: सूचना का अधिकार अधिनियम, 2005 की धारा 6(1) के अंतर्गत आवेदन','','महोदय/महोदया,','',
+   '1. आवेदक का नाम: '+(ME.name||B+B),'2. पता: '+addrLine(),'3. मोबाइल / ईमेल: '+(ME.mob||B)+' / '+(ME.mail||B),'4. माँगी गई सूचना:'];
+  q.forEach((x,i)=>Ls.push('   ('+(i+1)+') '+x));
+  Ls.push('5. कृपया '+(S.cert?'दस्तावेज़ों की प्रमाणित प्रतियाँ':'सूचना')+' ऊपर दिए पते पर डाक से'+(S.mail?' और ईमेल पर भी':'')+' भेजें।'+(S.insp?' धारा 2(j)(i) के तहत संबंधित अभिलेखों के निरीक्षण का अवसर भी दें।':''),
+   '6. शुल्क: '+(ME.bpl?'मैं गरीबी रेखा से नीचे (BPL) श्रेणी से हूँ; BPL प्रमाणपत्र की प्रति संलग्न है, अतः शुल्क देय नहीं है।':S.mode==='online'?'₹10 RTI पोर्टल पर ऑनलाइन जमा किया गया।':'₹10 IPO/DD संख्या '+B+' दिनांक '+B+' द्वारा संलग्न है।'),
+   '7. यदि यह सूचना किसी अन्य लोक प्राधिकरण के पास है, तो कृपया धारा 6(3) के अंतर्गत आवेदन स्थानांतरित कर मुझे सूचित करें।','8. मैं भारत का/की नागरिक हूँ।','',
+   'स्थान: '+(ME.place||B),'दिनांक: '+dmy(today()),'','हस्ताक्षर: '+B+B,'('+(ME.name||'नाम')+')');
+  return Ls.join('\n');
+}
+function appealText(){
+  const r=AP.r,d=calcR(r),hi=S.lang==='hi',g=[...AP.g],note=AP.note.trim(),ab='abcdef',filed=dmy(pd(r.filed)),Ls=[];
+  if(hi){
+    Ls.push('सेवा में,','प्रथम अपीलीय अधिकारी,',r.authority,'','विषय: सूचना का अधिकार अधिनियम, 2005 की धारा 19(1) के अंतर्गत प्रथम अपील','','महोदय/महोदया,','',
+     '1. अपीलकर्ता: '+(ME.name||B+B)+', '+addrLine(),'2. मोबाइल / ईमेल: '+(ME.mob||B)+' / '+(ME.mail||B),
+     '3. RTI आवेदन: '+(r.reg?'पंजीकरण संख्या '+r.reg+', ':'')+'दिनांक '+filed+', लोक सूचना अधिकारी, '+r.authority+' को।',
+     '4. लोक सूचना अधिकारी का उत्तर: '+(r.replyOn?'दिनांक '+dmy(pd(r.replyOn))+' को प्राप्त।':'आज तक प्राप्त नहीं, जबकि 30 दिन की समय-सीमा '+dmy(d.rd)+' को समाप्त हो गई।'),'5. अपील के आधार:');
+    g.forEach((k,i)=>Ls.push('   ('+ab[i]+') '+GR[k].hi));
+    if(note)Ls.push('   ('+ab[g.length]+') '+note);
+    Ls.push('6. माँगी गई राहत:','   (a) लोक सूचना अधिकारी को निर्देश दें कि मेरे आवेदन के सभी बिंदुओं की पूरी सूचना 15 दिन में दें।');
+    let k=1;
+    if(AP.g.has('noreply')||AP.g.has('fee'))Ls.push('   ('+ab[k++]+') सूचना धारा 7(6) के तहत निःशुल्क दी जाए।');
+    if(AP.g.has('denied'))Ls.push('   ('+ab[k++]+') धारा 10 के तहत जो अंश छूट में नहीं आते, वे दिए जाएँ।');
+    Ls.push('7. मैं भारत का/की नागरिक हूँ। इस आवेदन पर यह मेरी पहली अपील है।','','स्थान: '+(ME.place||B),'दिनांक: '+dmy(today()),'','हस्ताक्षर: '+B+B,'('+(ME.name||'नाम')+')');
+  }else{
+    Ls.push('To,','The First Appellate Authority,',r.authority,'','Subject: First appeal under Section 19(1) of the Right to Information Act, 2005','','Sir/Madam,','',
+     '1. Appellant: '+(ME.name||B+B)+', '+addrLine(),'2. Mobile / Email: '+(ME.mob||B)+' / '+(ME.mail||B),
+     '3. RTI application: '+(r.reg?'Registration No. '+r.reg+', ':'')+'filed on '+filed+' with the Public Information Officer, '+r.authority+'.',
+     '4. Reply of the PIO: '+(r.replyOn?'received on '+dmy(pd(r.replyOn))+'.':'not received till date, though the 30-day time limit ended on '+dmy(d.rd)+'.'),'5. Grounds of appeal:');
+    g.forEach((k,i)=>Ls.push('   ('+ab[i]+') '+GR[k].en));
+    if(note)Ls.push('   ('+ab[g.length]+') '+note);
+    Ls.push('6. Relief sought:','   (a) Direct the PIO to give complete information on all points of my application within 15 days.');
+    let k=1;
+    if(AP.g.has('noreply')||AP.g.has('fee'))Ls.push('   ('+ab[k++]+') The information be given free of charge under Section 7(6).');
+    if(AP.g.has('denied'))Ls.push('   ('+ab[k++]+') All parts that are not exempt be disclosed under Section 10.');
+    Ls.push('7. I am a citizen of India. This is my first appeal on this application.','','Place: '+(ME.place||B),'Date: '+dmy(today()),'','Signature: '+B+B,'('+(ME.name||'Name')+')');
+  }
+  return Ls.join('\n');
+}
+const noStop=x=>String(x||'').trim().replace(/[।.]+\s*$/,'');
+const pre=(v,re,p)=>re.test(v)?v:p+v;
+function locLine(cd,hi){
+  const p=[];
+  if(cd.vill)p.push(cd.vill.trim());
+  if(cd.gp&&cd.gp!==cd.vill)p.push(cd.gp.trim());
+  if(cd.block)p.push(pre(cd.block.trim(),/block|tehsil|taluk|mandal|ब्लॉक|प्रखंड|तहसील|तालुका|मंडल/i,hi?'ब्लॉक ':'Block '));
+  if(cd.dist)p.push(pre(cd.dist.trim(),/district|ज़िला|जिला/i,hi?'ज़िला ':'District '));
+  const s=stName(normSt(cd.st),hi);if(s)p.push(s);
+  return p.join(', ')||B;
+}
+function cmpText(){
+  const hi=CD.lang==='hi',loc=locLine(CD,hi),noun=cnoun(CD.cat,hi?0:1),prob=noStop(CD.problem)||B;
+  const Ls=hi?['विषय: '+loc+' में '+noun+' के संबंध में शिकायत','','महोदय/महोदया,','',
+     loc+' में '+prob+'।'+(CD.since?' यह समस्या '+noStop(CD.since)+' से बनी हुई है।':''),
+     CD.impact?'प्रभावित: '+noStop(CD.impact)+'।':null,'माँग: '+(noStop(CD.demand)||'शीघ्र कार्रवाई')+'।','',
+     'संबंधित फ़ोटो संलग्न हैं। कृपया आवश्यक कार्रवाई करें और की गई कार्रवाई से अवगत कराएँ।','','भवदीय,']
+   :['Subject: Complaint regarding '+noun+' at '+loc,'','Sir/Madam,','',
+     'At '+loc+': '+prob+'.'+(CD.since?' This has continued for '+noStop(CD.since)+'.':''),
+     CD.impact?'Affected: '+noStop(CD.impact)+'.':null,'Action requested: '+(noStop(CD.demand)||'prompt action')+'.','',
+     'Photographs are attached. Kindly take the necessary action and inform me of the action taken.','','Yours faithfully,'];
+  Ls.push(ME.name||B);
+  if(ME.mob)Ls.push((hi?'मोबाइल: ':'Mobile: ')+ME.mob);
+  Ls.push((hi?'दिनांक: ':'Date: ')+dmy(today()));
+  return Ls.filter(x=>x!==null).join('\n');
+}
+function postText(){
+  const hi=CD.lang==='hi',loc=[CD.vill,CD.block&&CD.block!==CD.vill?CD.block:'',CD.dist].map(x=>String(x||'').trim()).filter(Boolean).join(', ')||B,prob=noStop(CD.problem)||B;
+  const tag=CD.dist?' #'+CD.dist.replace(/[^\p{L}\p{M}\p{N}]+/gu,''):'';
+  return hi?loc+': '+prob+(CD.since?' — '+noStop(CD.since)+' से':'')+'। कृपया संज्ञान लेकर कार्रवाई करें।'+tag:loc+': '+prob+(CD.since?', for '+noStop(CD.since):'')+'. Kindly take note and act.'+tag;
+}
+const portalName=r=>r.portal==='state'&&r.pname?r.pname:CP[r.portal]?tx(CP[r.portal][0]):String(r.portal||'');
+function repLetter(){
+  const k=LT.to,r=REPS[k]||{name:'',office:''},hi=CD.lang==='hi',rk=RK.find(x=>x[0]===k)||RK[0],it=LT.about==='draft'?null:R.find(x=>x.id===LT.about);
+  const cd=it&&it.cd?it.cd:CD,loc=locLine(cd,hi),prob=noStop(cd.problem)||B,isR=it&&!isCmp(it),el=ELECTED.includes(k),nm=String(r.name||'').trim();
+  const off=String(r.office||'').trim()||(k==='mla'?ME.ac:k==='mp'?ME.pc:k==='dm'?ME.dist:k==='bdo'?ME.block:'')||'';
+  const days=it?diff(pd(it.filed)||today(),today()):0,pn=it&&isCmp(it)?portalName(it):'';
+  const Ls=[];
+  if(hi){
+    Ls.push('सेवा में,',nm?(el?'माननीय '+nm+' जी,':nm+','):null,rk[2][0]+(off?', '+off:''),'');
+    Ls.push('विषय: '+(isR?'RTI आवेदन पर सूचना दिलाने हेतु अनुरोध':loc+' में '+cnoun(cd.cat,0)+' — हस्तक्षेप हेतु अनुरोध'),'','महोदय/महोदया,','');
+    Ls.push('मैं '+(ME.name||B)+', '+addrLine()+' का/की निवासी हूँ।'+(isR?'':' '+loc+' में '+prob+'।'+(cd.since?' यह समस्या '+noStop(cd.since)+' से बनी हुई है।':'')+(cd.impact?' प्रभावित: '+noStop(cd.impact)+'।':'')));
+    if(it&&!isR)Ls.push('','मैंने इस संबंध में '+pn+' पर दिनांक '+dmy(pd(it.filed))+' को शिकायत'+(it.reg?' (संख्या '+it.reg+')':'')+' दर्ज की थी। '+n2(days)+' दिन बीत जाने के बाद भी कोई ठोस कार्रवाई नहीं हुई है।');
+    if(isR)Ls.push('','मैंने '+it.authority+' में दिनांक '+dmy(pd(it.filed))+' को RTI आवेदन'+(it.reg?' (संख्या '+it.reg+')':'')+' दिया था, जिसका '+(it.replyOn?'उत्तर अधूरा है':'उत्तर अब तक नहीं आया')+'।');
+    Ls.push('','आपसे अनुरोध है कि '+(isR?'संबंधित विभाग से सूचना दिलवाने':'संबंधित विभाग से शीघ्र कार्रवाई कराने')+' की कृपा करें और मुझे प्रगति से अवगत कराएँ।');
+    if(!isR&&cd.demand)Ls.push('माँग: '+noStop(cd.demand)+'।');
+    if(LT.extra.trim())Ls.push('',LT.extra.trim());
+    Ls.push('','संलग्न: फ़ोटो'+(it?', शिकायत / आवेदन की प्रति':''),'','भवदीय,',ME.name||B,(ME.mob?'मोबाइल: '+ME.mob:'')+(ME.mob&&ME.mail?' · ':'')+(ME.mail?'ईमेल: '+ME.mail:''),'दिनांक: '+dmy(today()));
+  }else{
+    Ls.push('To,',nm?(el?'Hon’ble '+nm+',':nm+','):null,rk[2][1]+(off?', '+off:''),'');
+    Ls.push('Subject: '+(isR?'Request for help in obtaining information on my RTI application':'Request for your intervention: '+cnoun(cd.cat,1)+' at '+loc),'','Sir/Madam,','');
+    Ls.push('I am '+(ME.name||B)+', a resident of '+addrLine()+'.'+(isR?'':' At '+loc+': '+prob+'.'+(cd.since?' This has continued for '+noStop(cd.since)+'.':'')+(cd.impact?' Affected: '+noStop(cd.impact)+'.':'')));
+    if(it&&!isR)Ls.push('','I filed a complaint about this on '+pn+' on '+dmy(pd(it.filed))+(it.reg?' (No. '+it.reg+')':'')+'. '+n2(days)+' days later, no effective action has been taken.');
+    if(isR)Ls.push('','I filed an RTI application with '+it.authority+' on '+dmy(pd(it.filed))+(it.reg?' (No. '+it.reg+')':'')+', and '+(it.replyOn?'the reply is incomplete':'no reply has been received so far')+'.');
+    Ls.push('','I request you to kindly '+(isR?'have the department concerned provide the information':'have the department concerned act on this promptly')+' and keep me informed of the progress.');
+    if(!isR&&cd.demand)Ls.push('Action requested: '+noStop(cd.demand)+'.');
+    if(LT.extra.trim())Ls.push('',LT.extra.trim());
+    Ls.push('','Enclosed: photographs'+(it?', copy of the complaint or application':''),'','Yours faithfully,',ME.name||B,(ME.mob?'Mobile: '+ME.mob:'')+(ME.mob&&ME.mail?' · ':'')+(ME.mail?'Email: '+ME.mail:''),'Date: '+dmy(today()));
+  }
+  return Ls.filter(x=>x!==null).join('\n');
+}
+
+/* ---------- deadlines ---------- */
+const isCmp=r=>r.kind==='cmp'||String(r.id).startsWith('cmp-');
+function calcR(r){
+  const tdy=today(),f=pd(r.filed)||tdy,rd=add(f,(r.life?2:30)+(r.apio?5:0)),rep=pd(r.replyOn),apBy=add(rep||rd,30),ap=pd(r.appealOn),faa=ap?add(ap,30):null,fo=pd(r.faaOn),sec=ap?add(fo||faa,90):null;
+  let s,cls,next,can=false;
+  if(r.done){s=['पूरा हुआ','Done'];cls='ok';next=['बंद।','Closed.']}
+  else if(fo){s=['अपील पर निर्णय','Appeal decided'];cls='wait';next=tdy<=sec?['असंतुष्ट? दूसरी अपील '+fmt(sec)+' तक ('+n2(diff(tdy,sec))+' दिन)।','Not satisfied? Second appeal by '+fmt(sec)+' ('+diff(tdy,sec)+' days).']:['दूसरी अपील की अवधि बीत गई।','Second-appeal window closed.']}
+  else if(ap){if(tdy<=faa){s=['अपील में','In appeal'];cls='wait';next=['निर्णय '+fmt(faa)+' तक (अधिकतम '+fmt(add(ap,45))+')।','Decision due '+fmt(faa)+' (latest '+fmt(add(ap,45))+').']}else{s=['निर्णय नहीं आया','No decision'];cls='due';next=['दूसरी अपील सूचना आयोग में — '+fmt(sec)+' तक ('+n2(Math.max(0,diff(tdy,sec)))+' दिन)।','Second appeal to the Information Commission by '+fmt(sec)+' ('+Math.max(0,diff(tdy,sec))+' days).']}}
+  else if(rep){s=['उत्तर मिला','Reply received'];cls='wait';can=true;next=tdy<=apBy?['असंतुष्ट? पहली अपील '+fmt(apBy)+' तक ('+n2(diff(tdy,apBy))+' दिन)।','Not satisfied? First appeal by '+fmt(apBy)+' ('+diff(tdy,apBy)+' days).']:['अपील-अवधि बीती — देरी का कारण लिखकर अपील करें।','Appeal window passed — appeal with reasons for the delay.']}
+  else if(tdy<=rd){s=['उत्तर की प्रतीक्षा','Awaiting reply'];cls='wait';next=['उत्तर '+fmt(rd)+' तक — '+n2(diff(tdy,rd))+' दिन शेष।','Reply due '+fmt(rd)+' — '+diff(tdy,rd)+' days left.']}
+  else if(tdy<=apBy){s=['उत्तर में देरी','Reply late'];cls='due';can=true;next=[n2(diff(rd,tdy))+' दिन देर। पहली अपील '+fmt(apBy)+' तक; सूचना अब निःशुल्क (धारा 7(6))।',diff(rd,tdy)+' days late. First appeal by '+fmt(apBy)+'; information is now free (Section 7(6)).']}
+  else{s=['अपील-अवधि बीती','Appeal window passed'];cls='due';can=true;next=['देरी का कारण लिखकर अपील करें, या धारा 18 में शिकायत।','Appeal with reasons for the delay, or complain under Section 18.']}
+  const A=Math.max(1,diff(f,rep||rd)),tot=A+30+45+90;
+  return{rd,rep,apBy,ap,faa,sec,s,cls,next,can,day:diff(f,tdy),seg:[['a',A/tot*100],['b',30/tot*100],['c',45/tot*100],['d',90/tot*100]],now:Math.min(99,Math.max(1,diff(f,tdy)/tot*100))};
+}
+function calcC(r){
+  const tdy=today(),f=pd(r.filed)||tdy,days=Math.max(1,+r.days||30),due=add(f,days),rep=pd(r.replyOn),br=!!(r.cd&&normSt(r.cd.st)==='br'),est=CP[r.portal]?CP[r.portal][2]:1;
+  let s,cls,next;
+  if(r.done){s=['हल हुई','Resolved'];cls='ok';next=['बंद।','Closed.']}
+  else if(rep){s=['उत्तर मिला','Reply received'];cls='wait';next=['असंतुष्ट? '+(br?'लोक शिकायत में सुनवाई माँगें।':'अपील, RTI या प्रतिनिधि को पत्र।'),'Not satisfied? '+(br?'Ask for a Lok Shikayat hearing.':'Appeal, file an RTI or write a letter.')]}
+  else if(tdy<=due){s=['प्रतीक्षा','Waiting'];cls='wait';next=['कार्रवाई '+fmt(due)+' तक — '+n2(diff(tdy,due))+' दिन शेष'+(est?' (अनुमान)':'')+'।','Action due '+fmt(due)+' — '+diff(tdy,due)+' days left'+(est?' (estimate)':'')+'.']}
+  else{s=['समय-सीमा पार','Overdue'];cls='due';next=[n2(diff(due,tdy))+' दिन ऊपर। RTI डालें, प्रतिनिधि को लिखें'+(br?'; लोक शिकायत में सुनवाई भी।':'।'),diff(due,tdy)+' days over. File an RTI and write to your representative'+(br?'; or seek a Lok Shikayat hearing.':'.')]}
+  const tot=days+60;
+  return{due,s,cls,next,day:diff(f,tdy),seg:[['a',days/tot*100],['b',30/tot*100],['c',30/tot*100]],now:Math.min(99,Math.max(1,diff(f,tdy)/tot*100))};
+}
+
+/* ---------- storage: private per-person db, else this browser ---------- */
+const LS='rtiSaathi.v1';
+const lsGet=()=>{try{return JSON.parse(localStorage.getItem(LS)||'null')}catch(e){return null}};
+const lsPut=()=>{try{localStorage.setItem(LS,JSON.stringify({S:S.sample?null:S,CD:CD.sample?null:CD,ME,REPS,R:R.filter(r=>!r.sample)}))}catch(e){}};
+let saveTxt=M.local;
+const saveNote=m=>{saveTxt=m;$('#saveMsg').textContent=tx(m)};
+const body=id=>{if(id==='me')return clone(ME);if(id==='reps')return clone(REPS);const d=clone(id==='cdraft'?CD:S);delete d.sample;return d};
+const tmr={},chain={};
+function persist(id){st.touched=true;clearTimeout(tmr[id]);tmr[id]=setTimeout(()=>flush(id),700)}
+function flush(id){
+  if(st.mode==='local'){lsPut();return}
+  if(st.mode!=='db'){st.dirty.add(id);return}
+  if((id==='draft'&&S.sample)||(id==='cdraft'&&CD.sample))return;
+  const data=body(id);run(id,()=>st.col.doc(id).set(data));
+}
+function run(id,fn){chain[id]=(chain[id]||Promise.resolve()).then(fn).then(()=>saveNote(M.saved)).catch(dbErr)}
+function dbErr(e){
+  const c=e&&e.code;
+  if(c==='quota_exceeded'){saveNote(M.quota);return}
+  if(c==='invalid_argument'||c==='resource_exhausted'){saveNote(M.notSaved);return}
+  st.mode='local';lsPut();saveNote(M.local);
+}
+function putR(r){
+  st.touched=true;if(r.sample)return;
+  if(st.mode==='local'){lsPut();return}
+  if(st.mode!=='db'){st.pending=st.pending.filter(x=>x.id!==r.id);st.pending.push(r);return}
+  const d=clone(r);delete d.id;run(r.id,()=>st.col.doc(r.id).set(d));
+}
+function delR(r){
+  if(st.mode==='local'){lsPut();return}
+  if(st.mode!=='db'){st.pending=st.pending.filter(x=>x.id!==r.id);st.delq.push(r.id);return}
+  run(r.id,()=>st.col.doc(r.id).delete());
+}
+const byFiled=(a,b)=>(b.filed||'').localeCompare(a.filed||'')||(b.id>a.id?1:-1);
+function tidy(){
+  ME.st=normSt(ME.st);CD.st=normSt(CD.st);S.st=normSt(S.st);
+  if(!CATS.some(c=>c[0]===CD.cat))CD.cat='other';
+  if(!Array.isArray(S.qs)||!S.qs.length)S.qs=[''];
+  fillFromMe();
+}
+function adopt(m,rs){
+  if(m.me)ME={...ME,...m.me};if(m.reps)for(const k in REPS)REPS[k]={...REPS[k],...(m.reps[k]||{})};
+  if(m.draft)S={...S,...m.draft,sample:false};if(m.cdraft)CD={...CD,...m.cdraft,sample:false};
+  tidy();
+  R=rs.sort(byFiled);
+}
+function loadLocal(){
+  st.mode='local';
+  const d=lsGet();
+  if(d&&!st.touched){adopt({me:d.ME,reps:d.REPS,draft:d.S,cdraft:d.CD},Array.isArray(d.R)?d.R:[]);renderAll()}
+  else if(st.touched)lsPut();
+  saveNote(M.local);
+}
+function onSnap(snap){
+  const m={},rs=[];
+  for(const d of snap.docs){const v=d.data()||{};if(/^(rti|cmp)-/.test(d.id))rs.push({...v,id:d.id});else m[d.id]=v}
+  if(st.mode!=='db'){
+    if(snap.metadata.fromCache){if(!st.touched){adopt(m,rs);renderAll()}return}
+    clearTimeout(st.timer);st.mode='db';
+    const keep={...m};
+    for(const id of['me','reps','draft','cdraft'])if(st.dirty.has(id)&&!(id==='draft'&&S.sample)&&!(id==='cdraft'&&CD.sample)){flush(id);delete keep[id]}
+    st.dirty.clear();
+    const pend=st.pending,gone=st.delq;st.pending=[];st.delq=[];
+    adopt(keep,rs.filter(x=>!gone.includes(x.id)).concat(pend.filter(p=>!rs.some(x=>x.id===p.id))));
+    pend.forEach(putR);gone.forEach(id=>run(id,()=>st.col.doc(id).delete()));
+    renderAll();saveNote(M.savedAcc);return;
+  }
+  R=rs.sort(byFiled);renderTrk();renderLetterOpts();
+}
+async function initDb(){
+  if(!C){loadLocal();return}
+  let db=null,u=null,id=null;
+  try{[db,u]=await Promise.all([C.use('db'),C.use('user')]);id=u?await u.id():null}catch(e){}
+  if(!db||!id){loadLocal();return}
+  st.col=db.collection('data/users/'+id);
+  saveNote(M.loading);
+  st.timer=setTimeout(()=>{if(st.mode!=='db')saveNote(M.slow)},10000);
+  try{st.col.onSnapshot(onSnap,()=>{clearTimeout(st.timer);loadLocal()})}catch(e){clearTimeout(st.timer);loadLocal()}
+}
+
+/* ---------- render: complain ---------- */
+const stone=(c,n)=>'<svg viewBox="0 0 44 58" aria-hidden="true"><ellipse cx="22" cy="55" rx="17" ry="2.6" fill="rgba(0,0,0,.2)"/><path d="M5 55V22A17 17 0 0 1 39 22V55Z" fill="#fbfaf5" stroke="#8f897c" stroke-width="1.2"/><path d="M5 26V22A17 17 0 0 1 39 22V26Z" fill="'+c+'"/><path d="M8 22A14 14 0 0 1 17 9" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none" stroke-linecap="round"/><text x="22" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="#3a352c" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif">'+n+'</text></svg>';
+const chipLink=l=>{const lk=typeof l==='string'?LK[l]:l;return'<a class="chip" href="'+esc(tx(lk[0]))+'" target="_blank" rel="noopener">'+esc(tx(lk[1]))+' ↗</a>'};
+const telChip=n=>'<a class="chip" href="tel:'+esc(String(n).replace(/[^\d+]/g,''))+'">'+esc(tx(['कॉल ','Call ']))+'<span class="n">'+esc(n)+'</span></a>';
+function spSteps(c){return!c?['pick']:c==='br'?['sahyog','lok']:c==='tg'?['praja','cpg']:SGM[c]&&SGM[c].p?['sg']:['cpg']}
+function route(){
+  const c=CD.cat,s=CD.sub,stt=normSt(CD.st),br=stt==='br',sp=spSteps(stt);
+  let r;
+  if(c==='road')r=s==='nh'?['nhai','cpg','rti','rep']:s==='village'?[br?'rwd':'meri',...sp,'rti','rep']:s==='city'?['civic',...sp,'rti','rep']:[...sp,'rti','rep'];
+  else if(c==='power')r=['power',...sp,'rti','rep'];
+  else if(c==='water')r=[br?'phed':'civic',...sp,'rti','rep'];
+  else if(c==='civic')r=['civic',...sp,'rti','rep'];
+  else if(c==='stalled')r=['stalledRti',...sp,'stalledRep'];
+  else if(c==='scheme'||c==='ration')r=[...sp,'cpg','rti','rep'];
+  else if(c==='health')r=['ayush',...sp,'rti'];
+  else if(c==='police')r=['police',...sp,'rti','rep'];
+  else if(c==='corruption')r=['cvc',...sp,'rti'];
+  else if(c==='cyber')r=['c1930','ncrp','bank','chakshu'];
+  else if(c==='phone')r=['ceir','chakshu','c1930'];
+  else if(c==='bank')r=['bank','rbi'];
+  else if(c==='insurance')r=['insurer','bima'];
+  else if(c==='pf')r=['epf','cpg','rti'];
+  else if(c==='aadhaar')r=['uidai','cpg'];
+  else if(c==='train')r=['rail','cpg','rti'];
+  else if(c==='consumer')r=['nch'];
+  else if(c==='senior')r=['elder',...sp];
+  else r=[...sp,'cpg','rti','rep'];
+  return[...new Set(r)];
+}
+function getStep(k){
+  if(k!=='sg')return ST[k];
+  const g=SGM[normSt(CD.st)],p=g.p;
+  return{w:W.next,h:[p.n[0]+(p.tel?' · '+p.tel:''),p.n[1]+(p.tel?' · '+p.tel:'')],
+   p:[g.n[0]+' सरकार का आधिकारिक पोर्टल।','Government of '+g.n[1]+' — official portal.'],
+   l:p.u?[[p.u,hostOf(p.u)]]:[],tel:p.tel,pk:p.pk||'state'};
+}
+function renderComplain(){
+  const grp=n=>'<div class="cg"><h3>'+esc(t(n===1?'g1':'g2'))+'</h3><div class="tiles">'+CATS.filter(c=>c[2]===n).map(([k,nm])=>'<button type="button" data-v="'+k+'" aria-pressed="'+(CD.cat===k)+'">'+esc(tx(nm))+'</button>').join('')+'</div></div>';
+  $('#cats').innerHTML=grp(1)+grp(2);
+  const road=CD.cat==='road';
+  $('#subWrap').hidden=!road;
+  if(road){
+    $('#subQ').textContent=tx(SUBQ);
+    $('#subs').className='stones';
+    $('#subs').innerHTML=RS.map(r=>'<button type="button" data-v="'+r.k+'" aria-pressed="'+(CD.sub===r.k)+'">'+stone(r.c,r.k==='unknown'?'?':r.k==='nh'?'NH':r.k==='sh'?'SH':'12')+'<span>'+esc(tx(r.s))+'</span></button>').join('');
+    const cur=RS.find(r=>r.k===CD.sub);$('#subTip').textContent=cur?tx(cur.d):'';
+  }
+  $('#cSt').value=normSt(CD.st);
+  $('#ladder').innerHTML=route().map((k,i)=>{const x=getStep(k),links=(x.l||[]).map(chipLink).join('');
+    const tel=x.tel?telChip(x.tel):'';
+    const act=x.act==='rti'?'<button type="button" class="chip act" data-act="rti">'+esc(tx(['RTI बनाएँ','Draft RTI']))+'</button>':x.act==='letter'?'<button type="button" class="chip act" data-act="letter">'+esc(tx(['पत्र लिखें','Write letter']))+'</button>':'';
+    const trk=x.pk?'<button type="button" class="chip" data-act="track" data-pk="'+x.pk+'">'+esc(tx(['ट्रैक करें','Track']))+'</button>':'';
+    const when=i===0?(x.w===W.now?W.now:W.today):x.w;
+    return'<li><span class="when">'+esc(tx(when))+'</span><h3>'+esc(tx(x.h))+'</h3><p>'+esc(tx(x.p))+'</p><div class="links">'+links+tel+act+trk+'</div></li>'}).join('');
+  $('#keep').innerHTML=KEEP.concat(KEEPX[CD.cat]||[]).map(k=>'<li>'+esc(tx(k))+'</li>').join('');
+  press('#cLang',CD.lang);
+  for(const el of $$('[data-c]'))if(document.activeElement!==el)el.value=CD[el.dataset.c]||'';
+  renderCOut();
+}
+function renderCOut(){
+  $('#cOut').lang=CD.lang;$('#cOut').textContent=cmpText();
+  const p=postText();$('#cPost').lang=CD.lang;$('#cPost').textContent=p;
+  const n=[...p].length;$('#cPostN').textContent=n2(n)+' / 280';$('#cPostN').classList.toggle('over',n>280);
+}
+const touchCD=()=>persist('cdraft');
+
+/* ---------- render: representatives ---------- */
+function renderReps(){
+  for(const el of $$('[data-a]'))if(document.activeElement!==el)el.value=ME[el.dataset.a]||'';
+  $('#look').innerHTML=LOOK.map(([p,ls])=>'<li>'+esc(tx(p))+(ls.length?'<div class="links" style="margin-top:6px">'+ls.map(chipLink).join('')+'</div>':'')+'</li>').join('');
+  const fl=[['name',['नाम','Name']],['phone',['फ़ोन','Phone']],['email',['ईमेल','Email']],['office',['क्षेत्र / कार्यालय','Seat / office']]];
+  $('#reps').innerHTML=RK.map(([k,lab])=>{const r=REPS[k];
+    return'<div class="rep"><h3>'+esc(tx(lab))+'</h3><div class="g">'+fl.map(([f,fn])=>'<label>'+esc(tx(fn))+'<input data-rk="'+k+'" data-rf="'+f+'" value="'+esc(r[f]||'')+'"'+(f==='email'?' type="email"':f==='phone'?' inputmode="tel"':'')+'></label>').join('')+'</div><div class="links" data-chips="'+k+'">'+repChips(k)+'</div></div>'}).join('');
+  renderLetterOpts();renderLetter();
+}
+function repChips(k){const r=REPS[k]||{},ph=String(r.phone||'').trim(),em=String(r.email||'').trim();return(ph?telChip(ph):'')+(em?'<a class="chip" href="mailto:'+esc(em)+'">'+esc(em)+'</a>':'')}
+function renderLetterOpts(){
+  $('#letTo').innerHTML=RK.map(([k,lab])=>'<option value="'+k+'">'+esc(tx(lab))+(REPS[k].name?' — '+esc(REPS[k].name):'')+'</option>').join('');
+  $('#letTo').value=LT.to;
+  const items=R.filter(r=>!r.sample);
+  $('#letAbout').innerHTML='<option value="draft">'+esc(tx(['मौजूदा मसौदा','Current draft']))+'</option>'+items.map(r=>'<option value="'+esc(r.id)+'">'+esc((isCmp(r)?tx(['शिकायत: ','Complaint: '])+(r.title||''):'RTI: '+(r.authority||''))+(r.reg?' ('+r.reg+')':''))+'</option>').join('');
+  if(LT.about!=='draft'&&!items.some(r=>r.id===LT.about))LT.about='draft';
+  $('#letAbout').value=LT.about;
+}
+function renderLetter(){
+  const txt=repLetter(),r=REPS[LT.to]||{};
+  $('#letOut').lang=CD.lang;$('#letOut').textContent=txt;
+  const m=$('#letMail');
+  if(r.email){const subj=txt.split('\n').find(x=>/^(विषय|Subject):/.test(x))||'';m.href='mailto:'+r.email+'?subject='+encodeURIComponent(subj.replace(/^(विषय|Subject):\s*/,''))+'&body='+encodeURIComponent(txt);m.hidden=false}else m.hidden=true;
+  $('#letNote').textContent=r.email?'':tx(['प्रतिनिधि का ईमेल भरें तो “ईमेल करें” दिखेगा।','Add their email to get an Email button.']);
+}
+
+/* ---------- render: RTI ---------- */
+function fillRti(){
+  press('#lang',S.lang);press('#lvl',S.level);press('#mode',S.mode);press('#tab',S.tab);
+  $('#auth').value=S.auth;$('#pio').value=S.pio;$('#st').value=S.st||'';
+  $('#oCert').checked=S.cert;$('#oMail').checked=S.mail;$('#oInsp').checked=S.insp;
+  $('#sampleTag').hidden=!S.sample;
+  $('#stWrap').hidden=S.level!=='state';
+  $('#authList').innerHTML=(S.level==='state'?SA:CA).map(x=>'<option value="'+esc(x)+'">').join('');
+  $('#lvlHint').textContent=tx(S.level==='central'?['₹10 · rtionline.gov.in या डाक','₹10 · rtionline.gov.in or post']:['सामान्यतः ₹10 · राज्य पोर्टल या डाक','Usually ₹10 · state portal or post']);
+  const s=rtiOf(S.st);
+  $('#stInfo').innerHTML='<a href="'+esc(s[0])+'" target="_blank" rel="noopener">'+esc(hostOf(s[0]))+' ↗</a> — '+esc(tx(s[1]));
+  for(const b of $$('#tpl button'))b.setAttribute('aria-pressed',String(b.dataset.v===S.tpl));
+  $('#tBox').hidden=S.tab!=='box';$('#tLetter').hidden=S.tab!=='letter';
+}
+const autosize=el=>{el.style.height='auto';el.style.height=Math.min(el.scrollHeight+2,360)+'px'};
+function renderQs(){
+  $('#qs').innerHTML=S.qs.map((q,i)=>'<li data-i="'+i+'"><textarea rows="3" aria-label="'+esc(tx(['प्रश्न ','Question ']))+(i+1)+'">'+esc(q)+'</textarea><button class="x" type="button" aria-label="'+esc(tx(['प्रश्न हटाएँ ','Remove question ']))+(i+1)+'">×</button><p class="lint">'+esc(lint(q))+'</p></li>').join('');
+  requestAnimationFrame(()=>$$('#qs textarea').forEach(autosize));
+}
+function renderHow(){
+  const s=rtiOf(S.st),cen=S.level==='central',url=cen?'https://rtionline.gov.in/':s[0];
+  const link='<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(hostOf(url))+' ↗</a>';
+  const au=esc(S.auth.replace(/\s*\(.*$/,'')||tx(['संबंधित विभाग','the department']));
+  const fee=ME.bpl?['BPL चुनें, कार्ड की प्रति लगाएँ — शुल्क नहीं।','Choose BPL and attach the card — no fee.']:null;
+  let Lh;
+  if(S.mode==='online')Lh=cen?[
+   [link+' → <b>Submit Request</b>',link+' → <b>Submit Request</b>'],
+   ['विभाग चुनें: <b>'+au+'</b> (न मिले तो उसका मंत्रालय)।','Pick <b>'+au+'</b> (or its ministry).'],
+   ['विवरण भरें, OTP से पुष्टि करें।','Fill in your details; confirm with OTP.'],
+   ['बॉक्स में <b>पोर्टल टेक्स्ट</b> पेस्ट करें; हिंदी हो तो PDF लगाएँ।','Paste the <b>Portal text</b>; attach the PDF for Hindi.'],
+   fee||['₹10 भुगतान — UPI, कार्ड या नेट बैंकिंग।','Pay ₹10 — UPI, card or net banking.'],
+   ['पंजीकरण संख्या ट्रैकर में जोड़ें।','Add the registration number to the Tracker.']]:[
+   [link+' — '+esc(s[1][0]),link+' — '+esc(s[1][1])],
+   ['विभाग चुनें, विवरण भरें।','Pick the department, fill in details.'],
+   ['<b>पोर्टल टेक्स्ट</b> पेस्ट करें।','Paste the <b>Portal text</b>.'],
+   fee||['शुल्क भरें — सामान्यतः ₹10।','Pay the fee — usually ₹10.'],
+   ['पंजीकरण संख्या ट्रैकर में जोड़ें।','Add the registration number to the Tracker.']];
+  else Lh=[
+   ['PDF बनाएँ, प्रिंट कर हस्ताक्षर करें।','Make the PDF, print and sign it.'],
+   ME.bpl?['BPL कार्ड की स्व-सत्यापित प्रति लगाएँ।','Attach a self-attested BPL card copy.']:cen?['₹10 का IPO — “Accounts Officer, '+au+'” के नाम; संख्या आवेदन में लिखें।','₹10 IPO payable to “Accounts Officer, '+au+'”; note its number in the letter.']:['₹10 शुल्क राज्य नियम से — IPO, कोर्ट फ़ीस स्टाम्प या चालान।','₹10 fee per state rules — IPO, court-fee stamp or challan.'],
+   ['स्पीड पोस्ट से PIO को भेजें; रसीद रखें।','Speed Post it to the PIO; keep the receipt.'],
+   ['डिलीवरी की तारीख़ ट्रैकर में डालें — 30 दिन वहीं से।','Enter the delivery date in the Tracker — 30 days count from it.']];
+  $('#how').innerHTML=Lh.map(x=>'<li>'+tx(x)+'</li>').join('');
+  $('#goPortal').href=url;
+}
+const SHORT='Please see the attached application (PDF) for the information sought under the Right to Information Act, 2005. I am a citizen of India.';
+function renderOut(){
+  const q=S.qs.map(x=>x.trim()).filter(Boolean);
+  const c=portalClean(boxText(q)),full=len(c.text),over=full>3000,box=c.hindi?SHORT:c.text,n=len(box);
+  $('#boxTxt').value=box;
+  $('#mBar').style.width=Math.min(100,n/30)+'%';$('#mTxt').textContent=n2(n)+' / 3000';
+  $('#meter').classList.toggle('over',n>3000);
+  const note=$('#boxNote');note.className='note';
+  if(c.hindi){note.textContent=tx(['हिंदी बॉक्स में नहीं चलती — PDF को “Supporting document” में लगाएँ, बॉक्स में ऊपर का छोटा टेक्स्ट डालें।','Hindi doesn’t work in the box — attach the PDF as “Supporting document” and paste the short text above.']);note.hidden=false}
+  else if(over){note.textContent=tx([n2(full)+' अक्षर — सीमा 3000। छोटा करें या PDF लगाएँ।',n2(full)+' characters — limit 3000. Shorten it or attach the PDF.']);note.classList.add('bad');note.hidden=false}
+  else if(c.changed){note.textContent=tx([c.changed+' अक्षर पोर्टल के लिए बदले गए; पत्र में मूल टेक्स्ट है।',c.changed+' characters adjusted for the portal; the letter keeps your text.']);note.hidden=false}
+  else note.hidden=true;
+  $('#cpShort').hidden=!over;
+  const hi=S.lang==='hi',lt=$('#letter');lt.lang=hi?'hi':'en';lt.textContent=hi?letterHI(q):letterEN(q);
+  $('#stamp').textContent=ME.bpl?'BPL · शुल्क माफ़':'₹10 शुल्क';
+  $('#authHint').textContent=S.auth.includes('____')?tx(['“____” भरें।','Fill in the “____”.']):'';
+  renderHow();
+  if(AP)renderAppeal();
+}
+
+/* ---------- render: tracker ---------- */
+function sampleR(){return[
+ {id:'s1',sample:true,kind:'cmp',title:tx(['सड़क की मरम्मत — गाँव की मुख्य सड़क','Road repair — village main road']),portal:'cpgrams',days:21,reg:'DARPG/E/2026/0048213',filed:iso(add(today(),-28)),replyOn:'',done:false,cd:{st:'',cat:'road'}},
+ {id:'s2',sample:true,authority:'Public Works Department',mode:'post',reg:'EU482913075IN',filed:iso(add(today(),-12)),life:false,apio:false,replyOn:'',appealOn:'',faaOn:'',done:false}]}
+function card(r){
+  const cmp=isCmp(r),d=cmp?calcC(r):calcR(r),f=pd(r.filed);
+  const head='<div class="rh"><h3><span class="kb">'+esc(cmp?tx(['शिकायत','Complaint']):'RTI')+'</span>'+esc(cmp?r.title:r.authority)+'</h3><span class="pill '+d.cls+'">'+esc(tx(d.s))+'</span></div>';
+  const sub='<p class="sub">'+esc(cmp?portalName(r):tx(r.mode==='post'?['डाक','Post']:['ऑनलाइन','Online']))+(r.reg?' · '+esc(r.reg):'')+' · '+esc(fmt(f))+' · '+esc(tx(['दिन ','day ']))+n2(Math.max(0,d.day))+(r.sample?' · '+esc(tx(['उदाहरण','example'])):'')+'</p>';
+  const bar='<div class="tlw" aria-hidden="true"><div class="tl">'+d.seg.map(s=>'<span class="'+s[0]+'" style="width:'+s[1].toFixed(2)+'%"></span>').join('')+'</div><i class="now" style="left:'+d.now.toFixed(2)+'%"></i></div>';
+  const dates=cmp?'<div class="dates"><div><span>'+esc(tx(['दर्ज','Filed']))+'</span><b>'+esc(fmt(f))+'</b></div><div><span>'+esc(tx(['कार्रवाई की तिथि','Action due']))+'</span><b>'+esc(fmt(d.due))+'</b></div><div><span>'+esc(tx(['बीते दिन','Days so far']))+'</span><b>'+n2(Math.max(0,d.day))+'</b></div></div>'
+   :'<div class="dates"><div><span>'+esc(tx(d.rep?['उत्तर मिला','Reply received']:['उत्तर की तिथि','Reply due']))+'</span><b>'+esc(fmt(d.rep||d.rd))+'</b></div><div><span>'+esc(tx(['पहली अपील तक','1st appeal by']))+'</span><b>'+esc(fmt(d.apBy))+'</b></div><div><span>'+esc(tx(['दूसरी अपील तक','2nd appeal by']))+'</span><b>'+esc(d.sec?fmt(d.sec):tx(['अपील के बाद','after appeal']))+'</b></div></div>';
+  const acts=[];
+  if(cmp&&!r.done)acts.push('<button class="btn" data-act="rti" type="button">'+esc(tx(['RTI बनाएँ','Draft RTI']))+'</button>','<button class="btn" data-act="letter" type="button">'+esc(tx(['पत्र','Letter']))+'</button>');
+  if(!cmp&&d.can&&!r.done)acts.push('<button class="btn" data-act="appeal" type="button">'+esc(tx(['पहली अपील','First appeal']))+'</button>');
+  if(!cmp&&!r.done&&!r.sample)acts.push('<button class="btn ghost" data-act="letter" type="button">'+esc(tx(['पत्र','Letter']))+'</button>');
+  if(!r.sample)acts.push('<button class="btn ghost" data-act="done" type="button">'+esc(tx(r.done?['दोबारा खोलें','Reopen']:cmp?['हल हुई','Resolved']:['पूरा हुआ','Mark done']))+'</button>','<button class="btn ghost" data-act="del" type="button">'+esc(tx(['हटाएँ','Remove']))+'</button>');
+  const fields=cmp?[['replyOn',['उत्तर / कार्रवाई की तारीख़','Reply or action date']]]:[['replyOn',['उत्तर मिलने की तारीख़','Reply received']],['appealOn',['पहली अपील की तारीख़','First appeal filed']],['faaOn',['अपील पर निर्णय की तारीख़','Appeal decided']]];
+  const upd=r.sample?'':'<details class="upd"'+(openUpd===r.id?' open':'')+'><summary>'+esc(tx(['तारीख़ें बदलें','Update dates']))+'</summary><div class="ug">'+fields.map(([k,lab])=>'<label>'+esc(tx(lab))+'<input type="date" data-f="'+k+'" value="'+esc(r[k]||'')+'"></label>').join('')+'</div></details>';
+  return'<article class="rc'+(r.sample?' smp':'')+'" data-id="'+esc(r.id)+'">'+head+sub+bar+dates+'<p class="next '+d.cls+'">'+esc(tx(d.next))+'</p><div class="row">'+acts.join('')+'</div>'+upd+'</article>';
+}
+function renderTrk(){
+  const real=R.filter(r=>!r.sample);
+  if(real.length)st.trkUsed=true;
+  $('#trkTag').hidden=!!st.trkUsed;
+  $('#trExp').hidden=!(DL&&real.length);
+  $('#rList').innerHTML=real.length?real.map(card).join(''):st.trkUsed?'<p class="hint">'+esc(tx(['अभी कुछ नहीं। शिकायत या RTI दर्ज करके ऊपर जोड़ें।','Nothing yet. File a complaint or RTI, then add it above.']))+'</p>':sampleR().map(card).join('');
+  const due=real.filter(r=>(isCmp(r)?calcC(r):calcR(r)).cls==='due').length;
+  $('#badge').hidden=!due;$('#badge').textContent=due;
+}
+function renderTrkForm(){
+  press('#rKind',KIND);
+  for(const el of $$('.onlyC'))el.hidden=KIND!=='cmp';
+  for(const el of $$('.onlyR'))el.hidden=KIND!=='rti';
+  $('#rAuthL').textContent=tx(KIND==='cmp'?['किस बारे में','What about']:['विभाग','Department']);
+  const v=$('#rP').value,g=SGM[normSt(CD.st)],sp=g&&g.p?' — '+tx(g.p.n):'';
+  $('#rP').innerHTML=Object.entries(CPG).map(([gk,gn])=>'<optgroup label="'+esc(tx(gn))+'">'+Object.entries(CP).filter(([,x])=>x[3]===gk).map(([k,[n,dd,e]])=>'<option value="'+k+'">'+esc(tx(n)+(k==='state'?sp:''))+' · '+(e?'≈':'')+dd+' '+esc(tx(['दिन','days']))+'</option>').join('')+'</optgroup>').join('');
+  $('#rP').value=v&&CP[v]?v:'state';
+  if(!$('#rDays').value)$('#rDays').value=CP[$('#rP').value][1];
+  const mo=$$('#rMode option');mo[0].textContent=tx(['ऑनलाइन','Online']);mo[1].textContent=tx(['डाक','Post']);
+}
+function renderAppeal(){
+  const r=AP.r;
+  $('#aplT').textContent=tx(['पहली अपील — ','First appeal — '])+r.authority+(r.sample?tx([' (उदाहरण)',' (example)']):'');
+  const tt=appealText();$('#aplOut').textContent=tt;$('#aplOut').lang=S.lang==='hi'?'hi':'en';
+  const c=portalClean(tt),n=len(c.text);
+  $('#aplCnt').textContent=c.hindi?tx(['हिंदी अपील: PDF को “Supporting document” में लगाएँ।','Hindi appeal: attach the PDF as “Supporting document”.']):tx(['पोर्टल बॉक्स के लिए '+n2(n)+' / 3000 अक्षर।','For the portal box: '+n2(n)+' / 3000 characters.'])+(n>3000?tx([' अधिक है — टिप्पणी छोटी करें।',' Too long — shorten the note.']):'');
+  for(const l of $$('#aplG label'))l.lastChild.textContent=' '+tx(GR[l.querySelector('input').value].l);
+}
+
+/* ---------- render: helplines ---------- */
+function hcard(it,mine){
+  const u=it.u?chipLink([it.u,it.ul||hostOf(tx(it.u))]):'';
+  return'<article class="hc'+(mine?' mine':'')+'"><h4>'+esc(tx(it.n))+'</h4><p>'+esc(tx(it.d))+'</p><div class="links">'+(it.tel||[]).map(telChip).join('')+u+'</div></article>';
+}
+function renderHelp(){
+  const q=HQ.trim().toLowerCase(),hs=HST||normSt(CD.st)||ME.st||'',g=SGM[hs];
+  $('#hSt').value=hs;
+  const has=(...a)=>!q||a.some(s=>String(s||'').toLowerCase().includes(q));
+  let html='',n=0;
+  if(g&&!q){
+    const p=g.p,rt=RTIP[hs],items=[];
+    items.push(p?{n:[p.n[0]+' — '+g.n[0],p.n[1]+' — '+g.n[1]],d:p.u?['राज्य का आधिकारिक शिकायत पोर्टल।','Official state grievance portal.']:ST.praja.p,u:p.u||null,tel:p.tel?[p.tel]:[]}
+     :{n:['CPGRAMS — '+g.n[0],'CPGRAMS — '+g.n[1]],d:['अलग राज्य पोर्टल सूचीबद्ध नहीं — CPGRAMS राज्य तक पहुँचाता है।','No separate state portal listed — CPGRAMS reaches the state.'],u:'https://pgportal.gov.in/'});
+    if(rt)items.push({n:['RTI ऑनलाइन — '+g.n[0],'RTI Online — '+g.n[1]],d:rt[1],u:rt[0]});
+    html+='<section class="hg"><h3>'+esc(tx(['आपका राज्य: ','Your state: '])+tx(g.n))+'</h3><div class="hcards">'+items.map(x=>hcard(x,true)).join('')+'</div></section>';
+  }
+  for(const grp of HL){
+    const its=grp.it.filter(it=>has(it.n[0],it.n[1],it.d[0],it.d[1],(it.tel||[]).join(' '),it.k));
+    if(!its.length)continue;n+=its.length;
+    html+='<section class="hg"><h3>'+esc(tx(grp.g))+'</h3><div class="hcards">'+its.map(x=>hcard(x)).join('')+'</div></section>';
+  }
+  const sts=stSorted().filter(([c,nm,p])=>has(nm[0],nm[1],p&&p.n[0],p&&p.n[1],p&&p.tel,'grievance portal state शिकायत पोर्टल राज्य'));
+  if(sts.length){n+=sts.length;
+    const open=!!q||(HOPEN!==null?HOPEN:matchMedia('(min-width:760px)').matches);
+    html+='<details class="hg stx"'+(open?' open':'')+'><summary><h3>'+esc(tx(['सभी राज्य','All states']))+'</h3><span class="count">('+n2(sts.length)+')</span></summary><ul class="stl">'+sts.map(([c,nm,p])=>'<li'+(c===hs?' class="mine"':'')+'><b>'+esc(tx(nm))+'</b><span>'+esc(p?tx(p.n)+(p.tel?' · '+p.tel:''):tx(['CPGRAMS से','Use CPGRAMS']))+'</span><div class="links">'+(p&&p.u?chipLink([p.u,hostOf(p.u)]):p?'':chipLink('cpg'))+(p&&p.tel?telChip(p.tel):'')+'</div></li>').join('')+'</ul></details>';
+  }
+  $('#hlList').innerHTML=html;$('#hlNone').hidden=!!n;
+}
+
+function stOpts(sel){$(sel).innerHTML='<option value="">'+esc(t('pickSt'))+'</option>'+stSorted().map(([c,nm])=>'<option value="'+c+'">'+esc(tx(nm))+'</option>').join('')}
+function applyLang(){
+  document.documentElement.lang=L==='hi'?'hi':'en-IN';
+  for(const el of $$('[data-t]'))el.textContent=t(el.dataset.t);
+  for(const el of $$('[data-tp]'))el.placeholder=t(el.dataset.tp);
+  press('#ulang',L);
+  $('#tpl').innerHTML=Object.entries(T).map(([k,v])=>'<button type="button" data-v="'+k+'">'+esc(tx(v.n))+'</button>').join('');
+  for(const s of['#cSt','#aSt','#st','#hSt'])stOpts(s);
+  $('#saveMsg').textContent=tx(saveTxt);
+  $('#pdfHint').textContent=DL?t('pdfHint'):tx(M.noDl);
+  applyTheme();
+}
+function renderAll(){
+  applyLang();
+  for(const el of $$('[data-k]'))if(document.activeElement!==el)el.value=ME[el.dataset.k]||'';
+  $('#mBpl').checked=!!ME.bpl;
+  renderComplain();renderReps();fillRti();renderQs();renderOut();renderTrkForm();renderTrk();renderHelp();
+}
+
+/* ---------- PDF: canvas pages into jsPDF, so Hindi shapes correctly ---------- */
+let JSP=null;
+function loadPdfLib(){
+  if(window.jspdf)return Promise.resolve(window.jspdf);
+  if(JSP)return JSP;
+  JSP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=()=>window.jspdf?ok(window.jspdf):no({code:'lib'});s.onerror=()=>{JSP=null;no({code:'lib'})};document.head.append(s)});
+  return JSP;
+}
+async function pdfBlob(text){
+  const FAM='-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,"Kohinoor Devanagari","Nirmala UI","Noto Sans Devanagari",sans-serif';
+  try{await document.fonts.ready}catch(e){}
+  const lib=await loadPdfLib();
+  const Wd=1240,Hd=1754,Mg=124,FS=27,LH=43,max=Wd-2*Mg,cv=document.createElement('canvas');cv.width=Wd;cv.height=Hd;
+  const g=cv.getContext('2d');g.font=FS+'px '+FAM;
+  const chunks=w=>{const o=[];let s='';for(const ch of w){if(s&&g.measureText(s+ch).width>max*.85){o.push(s);s=''}s+=ch}o.push(s);return o};
+  const lines=[];
+  for(const raw of text.split('\n')){
+    if(!raw.trim()){lines.push(null);continue}
+    const m=raw.match(/^(\s*)((?:\(\w+\)|\d{1,2}\.)\s+)?/),x0=g.measureText(m[1]).width,x1=x0+(m[2]?g.measureText(m[2]).width:0);
+    let cur='',x=x0;
+    for(const w0 of raw.trim().split(/\s+/))for(const w of(g.measureText(w0).width>max*.85?chunks(w0):[w0])){
+      const tt=cur?cur+' '+w:w;
+      if(cur&&x+g.measureText(tt).width>max){lines.push({x,t:cur});cur=w;x=x1}else cur=tt;
+    }
+    lines.push({x,t:cur});
+  }
+  const per=Math.floor((Hd-2*Mg)/LH),pages=[];
+  for(let i=0;i<lines.length;i+=per)pages.push(lines.slice(i,i+per));
+  const doc=new lib.jsPDF({unit:'pt',format:'a4',compress:true});
+  pages.forEach((pg,pi)=>{
+    g.fillStyle='#fff';g.fillRect(0,0,Wd,Hd);g.fillStyle='#111';g.font=FS+'px '+FAM;
+    pg.forEach((ln,li)=>{if(ln)g.fillText(ln.t,Mg+ln.x,Mg+FS+li*LH)});
+    if(pages.length>1){g.font='22px '+FAM;g.fillStyle='#555';g.fillText((pi+1)+' / '+pages.length,Wd/2-24,Hd-64)}
+    if(pi)doc.addPage();
+    doc.addImage(cv.toDataURL('image/jpeg',.86),'JPEG',0,0,595.28,841.89);
+  });
+  return doc.output('blob');
+}
+async function savePdf(text,name,btn){
+  if(!DL)return;
+  const o=btn.textContent;btn.disabled=true;btn.textContent=tx(M.pdfBusy);
+  try{const b=await pdfBlob(text);await DL.save({filename:name,data:b});toast(tx(M.pdfSaved)+(b.size>1e6?tx(M.pdfBig):''))}
+  catch(e){const c=e&&e.code;toast(tx(c==='declined'?M.pdfDecl:c==='host_unavailable'?M.pdfHost:c==='lib'?M.pdfLib:M.pdfFail))}
+  finally{btn.disabled=false;btn.textContent=o}
+}
+
+/* ---------- small ui ---------- */
+let tt=0;
+function toast(msg,act,fn){
+  const el=$('#toast');el.innerHTML='<span></span>'+(act?'<button type="button"></button>':'');
+  el.firstChild.textContent=msg;
+  if(act){el.lastChild.textContent=act;el.lastChild.onclick=()=>{el.hidden=true;fn()}}
+  el.hidden=false;clearTimeout(tt);tt=setTimeout(()=>{el.hidden=true},act?7000:3500);
+}
+async function copy(text,btn){
+  const o=btn.textContent;
+  try{await navigator.clipboard.writeText(text);btn.textContent=tx(M.copied)}
+  catch(e){btn.textContent=tx(M.copyFail)}
+  setTimeout(()=>{btn.textContent=o},2200);
+}
+const aiErr=e=>{const c=e&&e.code;return c==='cancelled'?'':tx(c==='rate_limited'?M.rate:c==='invalid_json'||c==='empty_completion'?M.bad:c==='refused'?M.refused:c==='session_expired'?M.signin:M.err)};
+const aiGone=e=>['not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(e&&e.code);
+
+/* ---------- views ---------- */
+const VIEWS=['complain','reps','rti','track','help'];
+function show(v,noScroll){
+  if(!VIEWS.includes(v))v='complain';
+  VIEW=v;
+  for(const x of VIEWS)$('#v-'+x).hidden=x!==v;
+  for(const a of $$('#nav a'))if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  const slot=$(v==='reps'?'[data-slot="me-reps"]':'[data-slot="me-rti"]');
+  $('#meCard').hidden=!(v==='reps'||v==='rti');
+  if(slot&&$('#meCard').parentNode!==slot)slot.append($('#meCard'));
+  if(v==='help')renderHelp();
+  if(!noScroll)window.scrollTo(0,0);
+}
+function go(v){if(location.hash!=='#'+v)location.hash=v;else show(v)}
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+/* ---------- complaint → RTI / letter / tracker ---------- */
+function guessAuth(c,s,stt){
+  const g=SGM[stt],gov=g?', Government of '+g.n[1]:'';
+  if(c==='road')return s==='nh'?'National Highways Authority of India (Project Implementation Unit ____)':s==='village'?(stt==='br'?'Rural Works Department, Government of Bihar (Works Division ____)':'Rural Development / Rural Works Department'+gov+' (Division ____)'):s==='city'?'Municipal Corporation / Municipal Council ____':'Public Works Department'+gov+' (Division ____)';
+  if(c==='power')return'Electricity distribution company'+(g?' ('+g.n[1]+')':'')+', Division ____';
+  if(c==='water')return stt==='br'?'Public Health Engineering Department, Government of Bihar (Division ____)':'Public Health Engineering / Water Supply Department'+gov+' (Division ____)';
+  if(c==='civic')return'Municipal Corporation / Gram Panchayat ____';
+  if(c==='police'||c==='cyber'||c==='phone')return'Office of the Superintendent of Police, ____';
+  if(c==='train')return'Ministry of Railways (____ Division)';
+  if(c==='bank')return'____ Bank (public sector bank)';
+  if(c==='pf')return'Employees Provident Fund Organisation (Regional Office ____)';
+  if(c==='aadhaar')return'Unique Identification Authority of India (Regional Office ____)';
+  if(c==='health')return'Health Department'+gov+' (Office of the Civil Surgeon / CMO, ____)';
+  if(c==='ration')return'Food and Civil Supplies Department'+gov+' (District Supply Office, ____)';
+  return'____ Department'+gov;
+}
+function rtiFrom(item){
+  const cd=item&&item.cd?item.cd:CD,c=cd.cat||'other',sb=cd.sub,stt=normSt(cd.st);
+  const lang=S.lang||L,central=(c==='road'&&sb==='nh')||['train','bank','pf','aadhaar'].includes(c);
+  let qs;
+  if(c==='stalled')qs=T.project[lang].slice();
+  else if(c==='pf'&&!(item&&item.reg))qs=T.pf[lang].slice();
+  else if((c==='police'||c==='cyber')&&!(item&&item.reg))qs=T.police[lang].slice();
+  else{qs=T.stuck[lang].slice();if(item&&item.reg){let k=0;qs[0]=qs[0].replace(/____/g,()=>++k===1?item.reg:k===2?dmy(pd(item.filed)):'____')}}
+  S={...S,qs,lang,level:central?'central':'state',st:stt||S.st,auth:guessAuth(c,sb,stt),pio:'',mode:central||RTIP[stt]?'online':'post',tpl:null,edited:true,sample:false};
+  S.tab=S.mode==='online'?'box':'letter';
+  persist('draft');fillRti();renderQs();renderOut();go('rti');toast(tx(M.rtiReady));
+}
+function letterFrom(item){
+  LT.about=item?item.id:'draft';
+  LT.to=['mla','mp','dm','sdm','bdo','local'].find(k=>REPS[k]&&String(REPS[k].name||'').trim())||'mla';
+  go('reps');renderLetterOpts();renderLetter();
+  setTimeout(()=>$('#letCard').scrollIntoView({block:'start'}),60);toast(tx(M.letReady));
+}
+function trackFrom(pk){
+  KIND='cmp';renderTrkForm();
+  $('#rP').value=CP[pk]?pk:'state';$('#rDays').value=CP[$('#rP').value][1];
+  const where=[CD.vill,CD.dist].map(x=>String(x||'').trim()).filter(Boolean).join(', ');
+  $('#rAuth').value=cnoun(CD.cat,L==='hi'?0:1).replace(/^\S/,x=>x.toUpperCase())+(where?' — '+where:'');
+  $('#rDate').value=iso(today());
+  go('track');setTimeout(()=>{$('#rReg').focus();toast(tx(M.fillReg))},80);
+}
+
+/* ---------- events: complain ---------- */
+$('#cats').onclick=e=>{const b=e.target.closest('button[data-v]');if(!b)return;CD.cat=b.dataset.v;if(CD.cat==='road'&&!CD.sub)CD.sub='unknown';touchCD();renderComplain()};
+$('#subs').onclick=e=>{const b=e.target.closest('button');if(!b)return;CD.sub=b.dataset.v;touchCD();renderComplain()};
+$('#cSt').onchange=e=>{CD.st=e.target.value;if(!ME.st&&CD.st){ME.st=CD.st;persist('me')}touchCD();renderComplain();renderTrkForm();renderHelp()};
+$('#cLang').onclick=e=>{const b=e.target.closest('button');if(!b)return;CD.lang=b.dataset.v;persist('cdraft');renderComplain();renderLetter()};
+for(const el of $$('[data-c]'))el.addEventListener('input',()=>{CD[el.dataset.c]=el.value;touchCD();renderCOut();renderLetter()});
+$('#ladder').onclick=e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;if(a==='rti')rtiFrom(null);else if(a==='letter')letterFrom(null);else if(a==='track')trackFrom(b.dataset.pk)};
+$('#cCopy').onclick=e=>copy($('#cOut').textContent,e.currentTarget);
+$('#cPostCopy').onclick=e=>copy($('#cPost').textContent,e.currentTarget);
+$('#cTrack').onclick=()=>{const k=route().map(x=>getStep(x).pk).find(Boolean);trackFrom(k)};
+$('#cClear').onclick=()=>{
+  const prev=clone(CD);
+  for(const f of CFIELDS)CD[f]='';fillFromMe();touchCD();renderComplain();renderLetter();
+  toast(tx(M.newCmp),tx(M.undo),()=>{CD=prev;persist('cdraft');renderComplain();renderLetter()});
+};
+$('#cAiStop').onclick=()=>{if(cctl)cctl.abort()};
+$('#cAiGo').onclick=async()=>{
+  const txt=$('#cAiIn').value.trim(),msg=$('#cAiMsg');
+  if(txt.length<12){msg.textContent=tx(M.tooShort);return}
+  cctl=new AbortController();$('#cAiGo').disabled=true;$('#cAiStop').hidden=false;msg.textContent=tx(M.think);
+  const prompt='A citizen in India wants to file a short, factual complaint with the government. Their words (Hindi, English or Hinglish):\n"""\n'+txt.slice(0,2500)+'\n"""\nFill these fields in '+(CD.lang==='hi'?'formal Hindi (Devanagari script)':'plain formal English')+', using only facts they gave; use an empty string for anything not given. Keep each field short.\nReply with only JSON: {"cat":"one of '+CATS.map(c=>c[0]).join(', ')+'","road":"for roads only: nh, sh, city, village or unknown","state":"Indian state or union territory name in English, or empty","vill":"village or locality","gp":"panchayat or ward","block":"block or tehsil","dist":"district","problem":"one line, no full stop","since":"since when","impact":"who is affected","demand":"the action requested"}';
+  try{
+    const r=await SM.json(prompt,{signal:cctl.signal});
+    if(!r||typeof r!=='object')throw{code:'invalid_json'};
+    for(const f of CFIELDS)if(r[f]&&String(r[f]).trim())CD[f]=String(r[f]).trim().slice(0,240);
+    if(CATS.some(([k])=>k===r.cat))CD.cat=r.cat;
+    if(CD.cat==='road')CD.sub=RS.some(x=>x.k===r.road)?r.road:'unknown';
+    const sc=stFromText(r.state);if(sc)CD.st=sc;
+    msg.textContent=tx(M.aiDone);persist('cdraft');renderComplain();renderLetter();renderTrkForm();
+  }catch(e){if(aiGone(e)){$('#cAi').hidden=true;return}msg.textContent=aiErr(e)}
+  finally{$('#cAiGo').disabled=false;$('#cAiStop').hidden=true}
+};
+
+/* ---------- events: representatives ---------- */
+for(const el of $$('[data-a]')){
+  el.addEventListener('input',()=>{ME[el.dataset.a]=el.value;persist('me');renderLetter()});
+  el.addEventListener('change',()=>{fillFromMe();touchCD();renderComplain();renderLetter();renderTrkForm();renderHelp()});
+}
+/* update only the call / mail chips, so the field the person taps next is never rebuilt under their finger */
+$('#reps').addEventListener('input',e=>{const i=e.target.closest('[data-rk]');if(!i)return;const k=i.dataset.rk;REPS[k][i.dataset.rf]=i.value;persist('reps');renderLetterOpts();renderLetter();const box=$('#reps [data-chips="'+k+'"]');if(box&&i.dataset.rf!=='name'&&i.dataset.rf!=='office')box.innerHTML=repChips(k)});
+$('#letTo').onchange=e=>{LT.to=e.target.value;renderLetter()};
+$('#letAbout').onchange=e=>{LT.about=e.target.value;renderLetter()};
+$('#letExtra').oninput=e=>{LT.extra=e.target.value;renderLetter()};
+$('#letCopy').onclick=e=>copy($('#letOut').textContent,e.currentTarget);
+$('#letPdf').onclick=e=>savePdf($('#letOut').textContent,'Letter_'+LT.to+'_'+iso(today())+'.pdf',e.currentTarget);
+
+/* ---------- events: helplines ---------- */
+$('#hlQ').addEventListener('input',e=>{HQ=e.target.value;renderHelp()});
+$('#hSt').onchange=e=>{HST=e.target.value;renderHelp()};
+$('#hlList').addEventListener('toggle',e=>{if(e.target.matches&&e.target.matches('details.stx')&&!HQ.trim())HOPEN=e.target.open},true);
+
+/* ---------- events: me ---------- */
+for(const el of $$('[data-k]'))el.addEventListener('input',()=>{ME[el.dataset.k]=el.value;persist('me');renderOut();renderCOut();renderLetter()});
+$('#mBpl').onchange=e=>{ME.bpl=e.target.checked;persist('me');renderOut()};
+
+/* ---------- events: RTI ---------- */
+const touchDraft=()=>{if(S.sample){S.sample=false;$('#sampleTag').hidden=true}persist('draft')};
+$('#tpl').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const k=b.dataset.v,tp=T[k],prev=clone(S),had=!S.sample&&S.qs.some(x=>x.trim());
+  S.qs=tp[S.lang].slice();S.tpl=k;S.edited=false;if(tp.l)S.level=tp.l;if(tp.a)S.auth=tp.a;
+  $('#tplTip').textContent=tx(tp.t);touchDraft();fillRti();renderQs();renderOut();
+  if(had)toast(tx(M.tpl),tx(M.undo),()=>{S=prev;fillRti();renderQs();renderOut();persist('draft')});
+};
+$('#qs').addEventListener('input',e=>{
+  const ta=e.target.closest('textarea');if(!ta)return;
+  const li=ta.closest('li'),i=+li.dataset.i;S.qs[i]=ta.value;S.edited=true;
+  li.querySelector('.lint').textContent=lint(ta.value);autosize(ta);touchDraft();renderOut();
+});
+$('#qs').addEventListener('click',e=>{
+  const b=e.target.closest('.x');if(!b)return;
+  const i=+b.closest('li').dataset.i,gone=S.qs[i];
+  S.qs.splice(i,1);if(!S.qs.length)S.qs=[''];S.edited=true;touchDraft();renderQs();renderOut();
+  if(gone.trim())toast(tx(M.qGone),tx(M.undo),()=>{S.qs.splice(i,0,gone);renderQs();renderOut();persist('draft')});
+});
+$('#addQ').onclick=()=>{S.qs.push('');S.edited=true;touchDraft();renderQs();renderOut();const all=$$('#qs textarea');all[all.length-1].focus()};
+$('#clearQ').onclick=()=>{
+  const prev=clone(S);
+  S={...S,qs:[''],auth:'',pio:'',tpl:null,edited:false,sample:false};$('#tplTip').textContent='';$('#aiWarn').innerHTML='';
+  touchDraft();fillRti();renderQs();renderOut();$('#qs textarea').focus();
+  if(!prev.sample)toast(tx(M.newRti),tx(M.undo),()=>{S=prev;fillRti();renderQs();renderOut();persist('draft')});
+};
+for(const[id,k]of[['#oCert','cert'],['#oMail','mail'],['#oInsp','insp']])$(id).onchange=e=>{S[k]=e.target.checked;touchDraft();renderOut()};
+$('#lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.lang=b.dataset.v;if(S.tpl&&!S.edited&&T[S.tpl])S.qs=T[S.tpl][S.lang].slice();persist('draft');fillRti();renderQs();renderOut()};
+$('#lvl').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.level=b.dataset.v;touchDraft();fillRti();renderOut()};
+$('#mode').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.mode=b.dataset.v;S.tab=S.mode==='online'?'box':'letter';persist('draft');fillRti();renderOut()};
+$('#tab').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.tab=b.dataset.v;persist('draft');fillRti()};
+$('#st').onchange=e=>{S.st=e.target.value;touchDraft();fillRti();renderOut()};
+$('#auth').oninput=e=>{S.auth=e.target.value;touchDraft();renderOut()};
+$('#pio').oninput=e=>{S.pio=e.target.value;touchDraft();renderOut()};
+$('#cpBox').onclick=e=>copy($('#boxTxt').value,e.currentTarget);
+$('#cpShort').onclick=e=>copy(SHORT,e.currentTarget);
+$('#cpL').onclick=e=>copy($('#letter').textContent,e.currentTarget);
+$('#pdfL').onclick=e=>savePdf($('#letter').textContent,'RTI_Application_'+iso(today())+'.pdf',e.currentTarget);
+$('#aiStop').onclick=()=>{if(ctl)ctl.abort()};
+$('#aiGo').onclick=async()=>{
+  const txt=$('#aiIn').value.trim(),msg=$('#aiMsg');
+  if(txt.length<12){msg.textContent=tx(M.tooShort);return}
+  ctl=new AbortController();$('#aiGo').disabled=true;$('#aiStop').hidden=false;msg.textContent=tx(M.think);$('#aiWarn').innerHTML='';
+  const prompt='You are helping a citizen in India write an application under the Right to Information Act, 2005.\nTheir problem, in their own words (may be Hindi, English or Hinglish):\n"""\n'+txt.slice(0,2500)+'\n"""\nWrite the questions in '+(S.lang==='hi'?'Hindi (Devanagari script)':'plain formal English')+'.\nRules for the questions:\n- 3 to 6 questions, one sentence each, each asking for information that exists in government records: status, dates, copies of documents, file notings, names and designations of officers, action taken reports, rules or citizen charter time limits.\n- Never ask "why", for opinions or for future promises; ask for "reasons recorded in the file" instead.\n- Keep every reference number, date and place they gave. Use ____ as a blank for anything needed but not given.\n- Do not ask for another private person\'s personal information (salary, property, tax returns, medical records): since November 2025 Section 8(1)(j) exempts personal information.\n'+(S.lang==='hi'?'':'- Use only plain ASCII letters, digits and the punctuation , . - ( ) / : ? because the central RTI portal rejects other characters (no quotes, apostrophes, semicolons or the rupee sign).\n')+'Reply with only JSON in this shape:\n{"level":"central" or "state","authority":"name of the public authority to address","why":"one short sentence in '+(L==='hi'?'Hindi':'English')+' on why this authority","questions":["..."],"warnings":["0 to 3 short tips in '+(L==='hi'?'Hindi':'English')+', for example when central vs state is unclear"]}';
+  try{
+    const r=await SM.json(prompt,{signal:ctl.signal});
+    const qs=Array.isArray(r&&r.questions)?r.questions.map(x=>String(x).trim()).filter(Boolean).slice(0,8):[];
+    if(!qs.length)throw{code:'invalid_json'};
+    S.qs=qs;S.tpl=null;S.edited=true;
+    if(r.level==='central'||r.level==='state')S.level=r.level;
+    if(r.authority)S.auth=String(r.authority).slice(0,160);
+    msg.textContent=r.why?String(r.why).slice(0,300):tx(M.aiDone);
+    $('#aiWarn').innerHTML=(Array.isArray(r.warnings)?r.warnings:[]).slice(0,3).map(x=>'<li>'+esc(String(x))+'</li>').join('');
+    $('#tplTip').textContent='';touchDraft();fillRti();renderQs();renderOut();
+  }catch(e){if(aiGone(e)){$('#aiBox').hidden=true;return}msg.textContent=aiErr(e)}
+  finally{$('#aiGo').disabled=false;$('#aiStop').hidden=true}
+};
+
+/* ---------- events: tracker ---------- */
+$('#rDate').value=iso(today());
+$('#rKind').onclick=e=>{const b=e.target.closest('button');if(!b)return;KIND=b.dataset.v;renderTrkForm()};
+$('#rP').onchange=e=>{$('#rDays').value=CP[e.target.value][1]};
+$('#addR').onsubmit=e=>{
+  e.preventDefault();
+  const base={filed:$('#rDate').value||iso(today()),reg:$('#rReg').value.trim(),replyOn:'',done:false};
+  let r;
+  if(KIND==='cmp'){
+    const pk=$('#rP').value,g=SGM[normSt(CD.st)];
+    r={id:'cmp-'+Date.now(),kind:'cmp',title:$('#rAuth').value.trim()||cnoun(CD.cat,L==='hi'?0:1),portal:pk,pname:pk==='state'&&g&&g.p?tx(g.p.n)+' ('+tx(g.n)+')':'',days:Math.max(1,Math.min(365,+$('#rDays').value||CP[pk][1])),...base,cd:{cat:CD.cat,sub:CD.sub,st:CD.st,lang:CD.lang,vill:CD.vill,gp:CD.gp,block:CD.block,dist:CD.dist,problem:CD.problem,since:CD.since,impact:CD.impact,demand:CD.demand}};
+  }
+  else r={id:'rti-'+Date.now(),authority:$('#rAuth').value.trim()||(!S.sample&&S.auth)||'RTI',mode:$('#rMode').value,...base,life:$('#rLife').checked,apio:$('#rApio').checked,appealOn:'',faaOn:''};
+  R.unshift(r);R.sort(byFiled);st.trkUsed=true;putR(r);renderTrk();renderLetterOpts();
+  $('#rAuth').value='';$('#rReg').value='';$('#rLife').checked=false;$('#rApio').checked=false;$('#rDate').value=iso(today());
+  toast(tx(M.added)+fmt(isCmp(r)?calcC(r).due:calcR(r).rd));
+};
+async function exportCsv(btn){
+  if(!DL)return;
+  const rows=[['type','title_or_authority','filed_on','channel','registration_no','due_on','status','reply_on','first_appeal_on','appeal_decided_on','closed']];
+  for(const r of R.filter(x=>!x.sample)){const c=isCmp(r),d=c?calcC(r):calcR(r);rows.push([c?'complaint':'rti',c?r.title:r.authority,r.filed,c?portalName(r):(r.mode==='post'?'post':'online'),r.reg||'',iso(c?d.due:d.rd),tx(d.s),r.replyOn||'',r.appealOn||'',r.faaOn||'',r.done?'yes':'no'])}
+  const csv='﻿'+rows.map(x=>x.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
+  btn.disabled=true;
+  try{await DL.save({filename:'Nagrik_Saathi_tracker_'+iso(today())+'.csv',data:new Blob([csv],{type:'text/csv'})});toast(tx(M.csv))}
+  catch(e){const c=e&&e.code;toast(tx(c==='declined'?M.pdfDecl:c==='host_unavailable'?M.pdfHost:M.err))}
+  finally{btn.disabled=false}
+}
+$('#trExp').onclick=e=>exportCsv(e.currentTarget);
+const findR=el=>{const a=el.closest('.rc');if(!a)return null;const id=a.dataset.id;return R.find(r=>r.id===id)||sampleR().find(r=>r.id===id)||null};
+$('#rList').addEventListener('click',e=>{
+  const b=e.target.closest('[data-act]');if(!b)return;
+  const r=findR(b);if(!r)return;const a=b.dataset.act;
+  if(a==='appeal')openAppeal(r);
+  else if(a==='rti')rtiFrom(r.sample?null:r);
+  else if(a==='letter')letterFrom(r.sample?null:r);
+  else if(a==='done'){r.done=!r.done;putR(r);renderTrk()}
+  else if(a==='del'){
+    R=R.filter(x=>x!==r);st.trkUsed=true;delR(r);renderTrk();renderLetterOpts();if(AP&&AP.r===r){AP=null;$('#apl').hidden=true}
+    toast(tx(M.gone),tx(M.undo),()=>{R.push(r);R.sort(byFiled);putR(r);renderTrk();renderLetterOpts()});
+  }
+});
+$('#rList').addEventListener('change',e=>{
+  const inp=e.target.closest('[data-f]');if(!inp)return;
+  const r=findR(inp);if(!r||r.sample)return;
+  r[inp.dataset.f]=inp.value;openUpd=r.id;putR(r);renderTrk();if(AP&&AP.r===r)renderAppeal();
+});
+$('#rList').addEventListener('toggle',e=>{const a=e.target.closest&&e.target.closest('.rc');if(a&&e.target.matches('details'))openUpd=e.target.open?a.dataset.id:(openUpd===a.dataset.id?'':openUpd)},true);
+$('#aplG').insertAdjacentHTML('beforeend',Object.entries(GR).map(([k,v])=>'<label class="chk"><input type="checkbox" value="'+k+'"> '+esc(tx(v.l))+'</label>').join(''));
+function openAppeal(r){
+  AP={r,g:new Set([pd(r.replyOn)?'partial':'noreply']),note:''};
+  for(const c of $$('#aplG input'))c.checked=AP.g.has(c.value);
+  $('#aplNote').value='';$('#apl').hidden=false;renderAppeal();
+  $('#apl').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+}
+$('#aplG').onchange=e=>{const c=e.target;if(!AP||c.type!=='checkbox')return;c.checked?AP.g.add(c.value):AP.g.delete(c.value);renderAppeal()};
+$('#aplNote').oninput=e=>{if(!AP)return;AP.note=e.target.value;renderAppeal()};
+$('#aplX').onclick=()=>{AP=null;$('#apl').hidden=true};
+$('#aplCp').onclick=e=>{const s=$('#aplOut').textContent,c=portalClean(s);copy(c.hindi?s:c.text,e.currentTarget)};
+$('#aplPdf').onclick=e=>savePdf($('#aplOut').textContent,'RTI_First_Appeal_'+iso(today())+'.pdf',e.currentTarget);
+
+/* ---------- language switch ---------- */
+$('#ulang').onclick=e=>{const b=e.target.closest('button');if(!b)return;L=b.dataset.v;try{localStorage.setItem('nagrik.lang',L)}catch(x){}
+  if(S.sample){S.lang=L;S.qs=T.stuck[L].slice()}
+  if(!CFIELDS.some(f=>String(CD[f]||'').trim()))CD.lang=L;
+  renderAll()};
+
+/* ---------- theme: system → light → dark, remembered on this device ---------- */
+function curTheme(){const d=document.documentElement.getAttribute('data-theme');return d==='light'||d==='dark'?d:'auto'}
+function applyTheme(){
+  const th=curTheme(),dark=th==='dark'||(th==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);
+  const ic={auto:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/>',
+    light:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/>',
+    dark:'<path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/>'}[th];
+  const nm={auto:['थीम: सिस्टम','Theme: system'],light:['थीम: हल्का','Theme: light'],dark:['थीम: गहरा','Theme: dark']}[th];
+  const b=$('#themeBtn');
+  if(b){b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ic+'</svg>';b.setAttribute('aria-label',tx(nm));b.title=tx(nm)}
+  const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=dark?'#141716':'#f4f4f1';
+}
+$('#themeBtn').onclick=()=>{
+  const nx={auto:'light',light:'dark',dark:'auto'}[curTheme()];
+  if(nx==='auto')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',nx);
+  try{nx==='auto'?localStorage.removeItem('nagrik.theme'):localStorage.setItem('nagrik.theme',nx)}catch(e){}
+  applyTheme()};
+try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyTheme)}catch(e){}
+
+/* ---------- platform capabilities light up when they resolve ---------- */
+/* outside Claude (a normal website), files are saved with an ordinary browser download */
+const webDL={save:async({filename,data})=>{const u=URL.createObjectURL(data),a=document.createElement('a');a.href=u;a.download=filename;a.rel='noopener';document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},1500);return{status:'saved'}}};
+function initCaps(){
+  if(!C){DL=webDL;for(const b of $$('.dl'))b.hidden=false;$('#pdfHint').textContent=t('pdfHint');renderTrk();return}
+  C.use('sample').then(s=>{if(typeof s==='function'&&typeof s.json==='function'){SM=s;$('#aiBox').hidden=false;$('#cAi').hidden=false}}).catch(()=>{});
+  C.use('downloads').then(d=>{if(d){DL=d;for(const b of $$('.dl'))b.hidden=false;$('#pdfHint').textContent=t('pdfHint');renderTrk()}else $('#pdfHint').textContent=tx(M.noDl)}).catch(()=>{});
+}
+
+/* ---------- boot, keeping unsaved typing across a page update ---------- */
+try{window.claude?.hot?.snapshot?.(()=>({S,CD,ME,REPS,R:R.filter(r=>!r.sample),touched:st.touched,view:VIEW}))}catch(e){}
+function start(h){
+  if(h&&(h.S||h.ME)){
+    if(h.S&&!h.S.sample)S={...S,...h.S};
+    if(h.CD&&!h.CD.sample)CD={...CD,...h.CD};
+    ME={...ME,...(h.ME||{})};
+    if(h.REPS)for(const k in REPS)REPS[k]={...REPS[k],...(h.REPS[k]||{})};
+    R=Array.isArray(h.R)?h.R:[];st.touched=!!h.touched;
+  }
+  tidy();
+  renderAll();show(location.hash.slice(1)||(h&&h.view)||'complain',true);initCaps();initDb();
+}
+const HOT=window.claude?.hot;
+if(HOT&&HOT.ready)HOT.ready(start);else start(HOT?.data??{});
+}
+</script>
+</body>
+</html>
