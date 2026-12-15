@@ -465,7 +465,7 @@ const $=s=>document.querySelector(s);
 const $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const clone=x=>JSON.parse(JSON.stringify(x));
-const C=window.claude||null;
+const C=null; /* standalone: no platform services, everything runs in the browser */
 
 /* dates: local calendar days only */
 const pad=n=>String(n).padStart(2,'0');
@@ -1301,7 +1301,7 @@ let JSP=null;
 function loadPdfLib(){
   if(window.jspdf)return Promise.resolve(window.jspdf);
   if(JSP)return JSP;
-  JSP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=()=>window.jspdf?ok(window.jspdf):no({code:'lib'});s.onerror=()=>{JSP=null;no({code:'lib'})};document.head.append(s)});
+  JSP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='vendor/jspdf.umd.min.js';s.onload=()=>window.jspdf?ok(window.jspdf):no({code:'lib'});s.onerror=()=>{JSP=null;no({code:'lib'})};document.head.append(s)});
   return JSP;
 }
 async function pdfBlob(text){
@@ -1627,7 +1627,6 @@ function initCaps(){
 }
 
 /* ---------- boot, keeping unsaved typing across a page update ---------- */
-try{window.claude?.hot?.snapshot?.(()=>({S,CD,ME,REPS,R:R.filter(r=>!r.sample),touched:st.touched,view:VIEW}))}catch(e){}
 function start(h){
   if(h&&(h.S||h.ME)){
     if(h.S&&!h.S.sample)S={...S,...h.S};
@@ -1639,8 +1638,7 @@ function start(h){
   tidy();
   renderAll();show(location.hash.slice(1)||(h&&h.view)||'complain',true);initCaps();initDb();
 }
-const HOT=window.claude?.hot;
-if(HOT&&HOT.ready)HOT.ready(start);else start(HOT?.data??{});
+start({});
 }
 </script>
 </body>

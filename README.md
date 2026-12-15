@@ -15,7 +15,7 @@ A simple Hindi and English helper for citizens anywhere in India: find the right
 
 ## Deploy
 
-It is a single static file (`index.html`). No build step and no server.
+The app is `index.html` plus the PDF library in `vendor/`. No build step and no server. Full steps, custom domain and a checklist are in [DEPLOY.md](DEPLOY.md).
 
 **GitHub Pages**
 1. Open the repository → **Settings** → **Pages**.
@@ -32,7 +32,7 @@ To try it locally, open `index.html` in any browser.
 
 - Everything you type stays in your own browser (`localStorage`). Nothing is sent to any server, and there is no tracking or analytics.
 - Clearing the browser's site data removes your saved entries. Use **CSV** in the Tracker to keep a copy.
-- The only outside file is the PDF library (jsPDF 2.5.1 from cdnjs), loaded when you first make a PDF.
+- No external services or CDNs: the PDF library (jsPDF 2.5.1) ships in `vendor/`, so the site works offline once loaded.
 
 ## Keeping the data current
 
